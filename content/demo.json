@@ -1,0 +1,980 @@
+{
+  "version": 1,
+  "updated": "2026-11-14",
+  "profile": {
+    "name": "林予星",
+    "latin": "LIN YUXING",
+    "role": "产品设计师 / 创意开发者",
+    "pitch": "让好点子，\n长出小宇宙。\n\n作品、经历和那些舍不得忘的瞬间，都被收进这片星轨：一半是展示柜，一半是记忆柜。",
+    "location": "星湾 · 可远程协作",
+    "status": "开放创意项目合作",
+    "facts": [
+      {
+        "value": "06",
+        "label": "精选项目与作品"
+      },
+      {
+        "value": "09",
+        "label": "段珍藏记忆"
+      },
+      {
+        "value": "03",
+        "label": "概念荣誉"
+      },
+      {
+        "value": "05",
+        "label": "核心技能"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "合作方向",
+        "value": "数字产品 / 创意交互",
+        "href": ""
+      },
+      {
+        "label": "工作方式",
+        "value": "项目制 / 远程协作",
+        "href": ""
+      },
+      {
+        "label": "演示邮箱",
+        "value": "hello@orbit-demo.invalid",
+        "href": "",
+        "reveal": true
+      }
+    ],
+    "anniversaries": [
+      {
+        "name": "毕业纪念日",
+        "date": "2026.06.20",
+        "yearly": true
+      },
+      {
+        "name": "予星创意实验室",
+        "date": "2025.03.01",
+        "yearly": false
+      },
+      {
+        "name": "第七轨道设计周",
+        "date": "2026.05.02",
+        "yearly": true
+      }
+    ],
+    "moments": [
+      {
+        "text": "你把最后一块西瓜留给了我，还假装自己不爱吃。"
+      },
+      {
+        "text": "下雨天共用一把伞，我的左肩和你的右肩都湿了。"
+      },
+      {
+        "text": "凌晨两点的改稿群里，你只回了一句：我在。"
+      },
+      {
+        "text": "第一次一起坐夜车，你把耳机分了一半给我。"
+      },
+      {
+        "text": "你记得我不吃香菜，比我妈记得还清楚。"
+      },
+      {
+        "text": "毕业照里你偷偷比了一个只有我看得懂的手势。"
+      },
+      {
+        "text": "海边骑行回来，两个人晒成了同一个色号。"
+      },
+      {
+        "text": "你说“慢慢来”，我就真的慢慢变好了。"
+      },
+      {
+        "text": "在洱海边一起数到第 99 只海鸥。"
+      },
+      {
+        "text": "布展那晚你送来的热豆浆，到现在还是我喝过最好喝的。"
+      }
+    ]
+  },
+  "settings": {
+    "showDrafts": true,
+    "world": "shelf",
+    "demoMode": true,
+    "gift": {
+      "on": false,
+      "to": "小满",
+      "from": "予星",
+      "message": "这一年我们一起熬过的夜、骑过的海边、看过的日出，我都悄悄收进了这个小宇宙。\n\n生日快乐，愿你永远有勇气去看更远的地方。",
+      "ritual": "birthday",
+      "candles": 24,
+      "wish": "愿你一直有去看更远地方的勇气。",
+      "wraps": true,
+      "gacha": true
+    },
+    "music": {
+      "src": "bgm:orbit-ambient",
+      "title": "星轨 · 环境音（演示用自制音轨）"
+    }
+  },
+  "sections": [
+    {
+      "id": "projects",
+      "name": "精选项目",
+      "latin": "Selected Projects",
+      "hue": "sky",
+      "shape": "cube",
+      "items": [
+        {
+          "id": "lumi-weather",
+          "title": "微光气象台",
+          "org": "LUMI WEATHER · 交互产品",
+          "role": "产品设计 / 3D创意开发",
+          "date": "2025.09",
+          "summary": "把降雨、风向与体感温度，转译成可漫游的城市天气盆景。",
+          "body": "先访谈通勤者，发现逐小时数值难以支持穿衣与出行判断。于是用低多边形街区承载天气：云高映射能见度，水纹表示降雨，风铃轨迹提示风向。完成纸面信息架构后，以灰盒测试镜头与缩放，再加入昼夜材质和“离家前一分钟”模式；12人走查中，关键天气查找平均缩短26%。",
+          "points": [
+            "天气图层可开关，避免信息堆叠",
+            "灰盒验证镜头，再制作材质",
+            "12人走查，查找耗时缩短26%"
+          ],
+          "tags": [
+            "3D数据叙事",
+            "交互原型",
+            "创意开发"
+          ],
+          "end": "2025.12",
+          "form": "screen",
+          "star": true,
+          "draft": false,
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/lumi-weather-1.jpg",
+              "alt": "微光气象台：天气盆景封面"
+            },
+            {
+              "type": "image",
+              "src": "media/lumi-weather-2.jpg",
+              "alt": "微光气象台：概念界面与天气图层"
+            },
+            {
+              "type": "video",
+              "src": "media/lumi-walkthrough.mp4",
+              "poster": "media/lumi-walkthrough-poster.jpg",
+              "alt": "微光气象台：界面走查录屏（演示）"
+            }
+          ]
+        },
+        {
+          "id": "moon-mail",
+          "title": "月面邮局",
+          "org": "MOON MAIL · 独立游戏",
+          "role": "游戏设计 / 交互与关卡",
+          "date": "2025.03",
+          "summary": "驾驶轻巧邮车穿越月尘，把未寄出的问候送到居民手中。",
+          "body": "围绕“低重力也有人情味”设定十分钟送信循环。玩家读取简短来信，规划两站路线，再用弹跳驾驶与磁铁机械臂投递。先做纸面关卡和灰盒，测试跳跃落点、信件阅读与失败回退；随后删去计分榜，以灯光、热茶和居民回礼推动探索。28名试玩者中，24人主动找到隐藏回信。",
+          "points": [
+            "双资源路线：电量与信件时限",
+            "跳跃落点用尘环提前预告",
+            "28人试玩，24人找到隐藏回信"
+          ],
+          "tags": [
+            "独立游戏",
+            "关卡设计",
+            "叙事交互"
+          ],
+          "end": "2025.08",
+          "form": "box",
+          "star": true,
+          "draft": false,
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/moon-mail-1.jpg",
+              "alt": "月面邮局：月球送信游戏概念封面"
+            }
+          ]
+        },
+        {
+          "id": "bloom-garden",
+          "title": "花园里的算法",
+          "org": "BLOOM · 生成艺术装置",
+          "role": "系统设计 / 创意开发",
+          "date": "2026.01",
+          "summary": "让观众的手势、停留与并肩关系，长成一座不重复的数字花园。",
+          "body": "装置以深度摄像头提取人数、距离和挥手速度，不保存影像。每株花由茎干弯曲、花瓣开合、色相三层规则生成；单人停留催生花苞，两人同步挥手才会授粉。先用二维粒子调通参数，再映射到三屏与花形灯，并设置无操作时的缓慢呼吸。三轮测试后，识别等待从1.8秒降至0.6秒，同时补充轮椅高度的手势校准。",
+          "points": [
+            "只取姿态特征，不保存影像",
+            "单人、双人规则对应不同反馈",
+            "识别等待由1.8秒降至0.6秒"
+          ],
+          "tags": [
+            "生成艺术",
+            "空间交互",
+            "参数化设计"
+          ],
+          "end": "2026.04",
+          "form": "frame",
+          "star": true,
+          "draft": false,
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/bloom-garden-1.jpg",
+              "alt": "花园里的算法：玻璃花卉生成艺术"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "works",
+      "name": "视觉作品",
+      "latin": "Visual Playground",
+      "hue": "pink",
+      "shape": "donut",
+      "items": [
+        {
+          "id": "moon-echo",
+          "title": "月面回声",
+          "form": "clapper",
+          "summary": "一支关于“被看见”的短片，让安静的月面有了自己的声音。",
+          "body": "独自在月面行走的小小探测器，遇到一束与自己频率相同的光；随着声波扩散，安静的地形逐渐有了色彩。\n\n以几何角色、柔和体积光与粒子运动组成画面，把情绪的变化放在节奏与空间之中。",
+          "points": [
+            "完成 12 个镜头的分镜和节奏设计",
+            "统一探测器、月面与光波的材质",
+            "适配横屏与竖屏两种构图"
+          ],
+          "tags": [
+            "动态短片",
+            "3D 视觉",
+            "空间叙事"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "video",
+              "src": "media/moon-echo-trailer.mp4",
+              "poster": "media/moon-echo-trailer-poster.jpg",
+              "alt": "月面回声：10 秒预告片（演示）"
+            },
+            {
+              "type": "image",
+              "src": "media/moon-echo-1.jpg",
+              "alt": "月面回声：动态短片主视觉"
+            }
+          ],
+          "star": true,
+          "draft": false,
+          "org": "原创动态短片 · 01:42",
+          "role": "分镜 / 动态设计 / 声音叙事",
+          "date": "2026.06"
+        },
+        {
+          "id": "pocket-atlas",
+          "title": "口袋星图",
+          "form": "book",
+          "summary": "把 24 次灵感实验，装订成一本可以随身携带的小宇宙。",
+          "body": "收集日常的窗影、路标、声音和颜色，把它们变成几何图形、配色与动效规则。\n\n书中的每一页都对应一个可以继续生长的想法：从纸面构图到交互草图，让灵感有迹可循。",
+          "points": [
+            "以四季为章节组织 24 组视觉实验",
+            "建立统一的网格、色标和索引",
+            "设计可拆卸卡片与双封面结构"
+          ],
+          "tags": [
+            "编辑设计",
+            "视觉实验",
+            "印刷与材质"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/pocket-atlas-1.jpg",
+              "alt": "口袋星图：视觉实验书籍封面"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "org": "POCKET ATLAS · 视觉实验集",
+          "role": "视觉实验 / 编辑与书籍设计",
+          "date": "2026.05"
+        },
+        {
+          "id": "slow-market",
+          "title": "慢游便利店",
+          "form": "box",
+          "summary": "一套为忙碌生活设计的情绪补给品：把暂停也做成一件小事。",
+          "body": "以“给自己五分钟”为核心，设计三款带有不同情绪温度的概念产品。\n\n奶油白、蜜桃粉和薄荷绿构成轻盈的包装系统；圆角的开口、可重复使用的盒型和贴纸，让拆开包装也成为一次小小的放松。",
+          "points": [
+            "设计标识、字体和三套包装配色",
+            "制作包装盒与桌面展示场景",
+            "建立可扩展的贴纸和图形系统"
+          ],
+          "tags": [
+            "品牌系统",
+            "包装设计",
+            "3D 产品视觉"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/slow-market-1.jpg",
+              "alt": "慢游便利店：概念品牌包装设计"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "org": "SLOW MARKET · 概念品牌",
+          "role": "品牌视觉 / 包装 / 3D",
+          "date": "2026.03"
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "name": "创作经历",
+      "latin": "Experience",
+      "hue": "lilac",
+      "shape": "planet",
+      "items": [
+        {
+          "id": "independent",
+          "title": "独立创意设计师",
+          "form": "badge",
+          "summary": "从一个好问题出发，把概念一路推进到可以体验的原型。",
+          "body": "围绕创意工具、交互展览与品牌体验开展独立设计。\n\n工作覆盖体验路径、界面、3D 视觉和可操作原型，重视画面表达，也在意每一次操作是否自然。",
+          "points": [
+            "以可交互原型帮助团队对齐方向",
+            "维护组件、状态与视觉规范",
+            "记录设计判断和迭代过程"
+          ],
+          "tags": [
+            "独立创作",
+            "产品体验",
+            "原型交付"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "予星创意实验室",
+          "role": "产品设计 / 创意开发",
+          "date": "2026.06",
+          "end": "至今"
+        },
+        {
+          "id": "studio-intern",
+          "title": "交互设计实习生",
+          "form": "badge",
+          "summary": "在产品逻辑和品牌表达之间，搭建一致、轻盈的体验语言。",
+          "body": "参与两款概念工具的体验探索，从使用场景、信息结构到高保真原型逐步推进。\n\n与视觉与开发伙伴共同讨论状态、动效和交互反馈，让静态方案真正变成可以使用的体验。",
+          "points": [
+            "绘制核心任务路径与异常状态",
+            "制作交互与动效原型",
+            "整理组件规范与开发交付说明"
+          ],
+          "tags": [
+            "团队协作",
+            "信息架构",
+            "交互设计"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "浮光数字工坊",
+          "role": "数字体验小组",
+          "date": "2025.07",
+          "end": "2025.12"
+        }
+      ]
+    },
+    {
+      "id": "awards",
+      "name": "荣誉收藏",
+      "latin": "Little Milestones",
+      "hue": "butter",
+      "shape": "star",
+      "items": [
+        {
+          "id": "nova-gold",
+          "title": "年度新锐创意奖",
+          "form": "trophy",
+          "summary": "微光气象台：让数值变成一眼就能读懂的日常风景。",
+          "body": "以天气数据与空间叙事的结合，展示了信息设计的另一种可能。\n\n这座奖杯收藏的是从研究、灰盒到完整体验的一次耐心探索。",
+          "points": [
+            "入选概念产品年度展示",
+            "完成产品、视觉与交互的统一表达"
+          ],
+          "tags": [
+            "概念产品",
+            "体验设计"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "星芽创意节 · 概念产品单元",
+          "role": "年度新锐创意",
+          "date": "2026.06"
+        },
+        {
+          "id": "orbit-silver",
+          "title": "交互体验银奖",
+          "form": "medal",
+          "summary": "月面邮局：用一封信和一次小小回应，让探索有了温度。",
+          "body": "以清晰的任务循环和细腻的情绪反馈，呈现温暖的轻量游戏体验。\n\n银色奖章代表对节奏、可读性与失败回退的持续打磨。",
+          "points": [],
+          "tags": [
+            "叙事交互",
+            "独立游戏"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "微光交互挑战 · 叙事体验组",
+          "role": "银奖",
+          "date": "2026.03"
+        },
+        {
+          "id": "bloom-selection",
+          "title": "年度精选装置",
+          "form": "certificate",
+          "summary": "花园里的算法：让不同的人在同一束数字花前相遇。",
+          "body": "以花朵生长回应手势与协作，把算法藏进容易理解的互动规则。\n\n展览版本包含单人探索、双人协作与无操作呼吸三种状态。",
+          "points": [],
+          "tags": [
+            "生成艺术",
+            "空间交互"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "第七轨道设计周 · 空间实验展",
+          "role": "年度精选作品",
+          "date": "2026.05"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "能力拼图",
+      "latin": "Creative Toolkit",
+      "hue": "mint",
+      "shape": "capsule",
+      "items": [
+        {
+          "id": "product-design",
+          "title": "产品体验设计",
+          "form": "figure",
+          "summary": "从使用场景与信息结构，到交互细节和高保真界面。",
+          "body": "擅长梳理任务路径、信息层级和状态反馈，先让核心流程清楚，再让体验有自己的情绪。",
+          "points": [
+            "场景与任务分析",
+            "信息架构与交互流程",
+            "界面原型与可用性走查"
+          ],
+          "tags": [
+            "产品思维",
+            "体验设计"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "level": 5
+        },
+        {
+          "id": "creative-code",
+          "title": "创意编程",
+          "form": "screen",
+          "summary": "把视觉概念做成可以操作、响应和探索的实时原型。",
+          "body": "使用网页图形与交互逻辑验证设计想法。关注输入、反馈与动画节奏，让代码成为创作材料。",
+          "points": [
+            "实时图形与交互反馈",
+            "状态和动效组织",
+            "性能与自适应优化"
+          ],
+          "tags": [
+            "WebGL",
+            "JavaScript",
+            "交互原型"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "level": 4
+        },
+        {
+          "id": "three-d",
+          "title": "3D 视觉与材质",
+          "form": "figure",
+          "summary": "用柔和材质、光线与桌面尺度，制造让人想拿起来的数字物件。",
+          "body": "探索黏土、玻璃、金属和纸张的材质关系，重视小尺寸下的辨识度与形体层次。",
+          "points": [],
+          "tags": [
+            "3D 造型",
+            "材质",
+            "灯光"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "level": 4
+        },
+        {
+          "id": "motion-story",
+          "title": "动态与叙事",
+          "form": "figure",
+          "summary": "用节奏、转场和微交互，让画面自然地向前走。",
+          "body": "从情绪曲线出发设计镜头与动效，用轻盈的运动提示状态，避免动画抢走内容本身。",
+          "points": [],
+          "tags": [
+            "动态设计",
+            "分镜",
+            "微交互"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "level": 4
+        },
+        {
+          "id": "design-system",
+          "title": "设计系统",
+          "form": "book",
+          "summary": "让颜色、组件、状态和规范，组成可持续生长的统一语言。",
+          "body": "把视觉决策记录成可复用的规则，为不同尺寸、状态与内容变化预留空间。",
+          "points": [
+            "色彩和文字层级",
+            "组件与交互状态",
+            "规范与交付"
+          ],
+          "tags": [
+            "组件系统",
+            "设计规范"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "level": 4
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "学习轨迹",
+      "latin": "Always Learning",
+      "hue": "peach",
+      "shape": "gem",
+      "items": [
+        {
+          "id": "college",
+          "title": "数字媒体设计",
+          "form": "cap",
+          "summary": "以交互设计、视觉传达与创意技术为学习主线。",
+          "body": "在产品设计、生成艺术和空间交互之间交叉学习，以《花园里的算法》完成毕业创作。",
+          "points": [
+            "交互设计与信息可视化",
+            "3D 视觉与动态图形",
+            "创意编程与空间叙事"
+          ],
+          "tags": [
+            "数字媒体",
+            "设计与技术"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "澄光设计学院",
+          "role": "设计学学士",
+          "date": "2022.09",
+          "end": "2026.06"
+        },
+        {
+          "id": "workshop",
+          "title": "创意编程研修",
+          "form": "certificate",
+          "summary": "完成实时图形、声音交互与空间叙事三个主题实验。",
+          "body": "通过短周期实验，把代码、声音和视觉放进同一套创作过程。\n\n每次练习都以一个可操作的小作品收尾，并记录参数、失败尝试与下一步方向。",
+          "points": [],
+          "tags": [
+            "实时图形",
+            "声音交互",
+            "实验创作"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "浮光交互研修营",
+          "role": "跨媒介创作课程",
+          "date": "2025.05",
+          "end": "2025.08"
+        }
+      ]
+    },
+    {
+      "id": "gifts",
+      "name": "礼物角",
+      "latin": "GIFT CORNER",
+      "hue": "pink",
+      "shape": "capsule",
+      "items": [
+        {
+          "summary": "打开前先挑一张喜欢的包装纸，再拆开火漆信封。",
+          "body": "这是礼物模式的入口：小满打开链接时，会先自己挑一张包装纸（蜜桃波点、丁香星空、薄荷格纹、午夜星轨），再拆开带火漆的信。\n\n包装纸是她自己选的，这份礼物从拆开的那一刻起，就有她的一份参与。",
+          "points": [],
+          "tags": [
+            "礼物模式",
+            "开箱"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "id": "gift-box",
+          "title": "给小满的生日礼物",
+          "org": "包装纸由收礼人自己挑",
+          "date": "2026.06.06",
+          "form": "giftbox"
+        },
+        {
+          "summary": "闭上眼睛许个愿，然后一根一根把蜡烛吹灭。",
+          "body": "蛋糕上插着蜡烛，一根一根点下去就会熄灭；全部吹灭以后，会跳出写给她的生日祝福。\n\n仪式感不需要很贵，只需要被认真准备过。",
+          "points": [],
+          "tags": [
+            "生日",
+            "仪式感"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "id": "gift-cake",
+          "title": "24 岁的生日蛋糕",
+          "org": "生日仪式",
+          "date": "2026.06.06",
+          "form": "cake"
+        },
+        {
+          "summary": "转一下把手，掉出来的每一颗扭蛋里，都装着一件我们一起做过的小事。",
+          "body": "扭蛋机里装着我们一起做过的小事：被雨淋湿的半边肩膀、分一半的耳机、凌晨两点的那句“我在”。\n\n每转一次，掉出来一颗；带照片的是闪光款。",
+          "points": [],
+          "tags": [
+            "扭蛋机",
+            "悄悄话"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "id": "gift-gacha",
+          "title": "我们的回忆扭蛋机",
+          "org": "10 颗扭蛋 · 每颗一件小事",
+          "date": "2026.06.06",
+          "form": "gacha"
+        }
+      ]
+    },
+    {
+      "id": "memories",
+      "name": "记忆柜",
+      "latin": "Memory Cabinet",
+      "hue": "peach",
+      "shape": "cloud",
+      "kind": "memory",
+      "form": "frame",
+      "items": [
+        {
+          "id": "mem-rooftop",
+          "title": "高考结束的屋顶",
+          "date": "2019.06.08",
+          "place": "星湾老城 · 天台",
+          "mood": "雀跃",
+          "era": "少年时代",
+          "summary": "最后一门交卷后，我们在天台等到了海上的烟花。",
+          "body": "汽水是在楼下小卖部买的，老板多送了一根吸管。考试时间表被压在瓶子下面，风一吹就哗啦啦地响。\n\n那天晚上我第一次觉得，未来是一张可以自己画的地图。",
+          "points": [],
+          "tags": [
+            "夏天",
+            "朋友",
+            "起点"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-rooftop.jpg",
+              "alt": "高考结束的屋顶"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "whisper": "那天的烟花其实只放了七分钟，我偷偷许了三个愿望，其中一个已经实现啦。"
+        },
+        {
+          "id": "mem-dorm",
+          "title": "搬进宿舍的第一天",
+          "date": "2022.09.01",
+          "place": "澄光设计学院 · 7 号楼",
+          "mood": "期待",
+          "era": "大学时代",
+          "summary": "贴好第一张课表，给桌上的小仙人掌起名叫“周一”。",
+          "body": "宿舍朝南，下午的光会把窗帘染成薄荷色。我在便利贴上写：保持好奇。后来这张便利贴跟着我搬了三次家。",
+          "points": [],
+          "tags": [
+            "新开始",
+            "大学"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-dorm.jpg",
+              "alt": "搬进宿舍的第一天"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "first": true
+        },
+        {
+          "id": "mem-bike",
+          "title": "海边骑行",
+          "date": "2023.07.16",
+          "place": "星湾环海路",
+          "mood": "自由",
+          "era": "大学时代",
+          "summary": "骑了 32 公里，篮子里的花一路都没掉。",
+          "body": "暑假的最后一个周末，沿着环海路一直骑到灯塔。停下来的时候天刚好变成粉色，我录下了这段视频，后来它成了《微光气象台》里“黄昏模式”的配色来源。",
+          "points": [],
+          "tags": [
+            "骑行",
+            "海",
+            "灵感来源"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-bike.jpg",
+              "alt": "海边骑行"
+            },
+            {
+              "type": "video",
+              "src": "media/mem-bike-ride.mp4",
+              "poster": "media/mem-bike-ride-poster.jpg",
+              "alt": "海边骑行 · 8 秒小视频"
+            }
+          ],
+          "star": true,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "whisper": "下坡的时候你喊了一句什么，风太大我没听清。现在可以告诉我了吗？"
+        },
+        {
+          "id": "mem-courtyard",
+          "title": "外婆的院子",
+          "date": "2024.10.27",
+          "place": "老家 · 柿子树下",
+          "mood": "怀念",
+          "era": "大学时代",
+          "summary": "外婆说，柿子要等第一场霜之后才最甜。",
+          "body": "这是只留给自己的一页。院子里的竹椅还是小时候那把，茶壶上的花是外婆自己描的。\n\n（仅自己可见：发布或分享访客版时，这段记忆不会出现。）",
+          "points": [],
+          "tags": [
+            "家",
+            "秋天"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-courtyard.jpg",
+              "alt": "外婆的院子"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": true,
+          "form": "frame"
+        },
+        {
+          "id": "mem-latenight",
+          "title": "凌晨两点的改稿",
+          "date": "2025.11.30",
+          "place": "予星创意实验室",
+          "mood": "疲惫但值得",
+          "era": "工作室时期",
+          "summary": "第 14 版方案终于让小星球“会呼吸”了。",
+          "body": "窗外一直在下雨，茶续了三次。速写本上画满了星星，屏幕里那颗小星球终于动得刚刚好。第二天客户说：就是这个感觉。",
+          "points": [],
+          "tags": [
+            "工作",
+            "坚持"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-latenight.jpg",
+              "alt": "凌晨两点的改稿"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame"
+        },
+        {
+          "id": "mem-letter",
+          "title": "写给十年后的自己",
+          "date": "2026.01.01",
+          "place": "书桌前",
+          "mood": "平静",
+          "era": "工作室时期",
+          "summary": "一封还没有寄出的信，只写给未来的我。",
+          "body": "希望你还记得为什么出发：不是为了被看见，而是想把喜欢的东西认真做出来。\n\n如果累了，就去海边骑一次车。",
+          "points": [],
+          "tags": [
+            "自我对话"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "private": true,
+          "form": "frame",
+          "letter": true,
+          "sealUntil": "2036.01.01"
+        },
+        {
+          "id": "mem-exhibit",
+          "title": "第一次布展的夜里",
+          "date": "2026.05.02",
+          "place": "第七轨道设计周 · B2 展厅",
+          "mood": "紧张又期待",
+          "era": "工作室时期",
+          "summary": "《花园里的算法》点亮的那一刻，整个展厅都安静了。",
+          "body": "纸箱、梯子、胶带和一台快没电的电脑。凌晨一点，玻璃花第一次按我们写的规则亮起来。三天后，它入选了年度精选。",
+          "points": [],
+          "tags": [
+            "展览",
+            "高光时刻"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-exhibit.jpg",
+              "alt": "第一次布展的夜里"
+            }
+          ],
+          "star": true,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "first": true
+        },
+        {
+          "id": "mem-graduation",
+          "title": "毕业那天",
+          "date": "2026.06.20",
+          "place": "澄光设计学院 · 中央草坪",
+          "mood": "骄傲",
+          "era": "大学时代",
+          "summary": "帽子抛得太高，落下来的时候已经分不清是谁的了。",
+          "body": "四年像一场很长的实验。毕业设计、通宵、展览、朋友，全部被抛向那天的天空。",
+          "points": [],
+          "tags": [
+            "毕业",
+            "青春"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-graduation.jpg",
+              "alt": "毕业那天"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame"
+        },
+        {
+          "id": "mem-capsule",
+          "title": "埋在草坪下的时光胶囊",
+          "date": "2026.06.20",
+          "place": "澄光设计学院 · 中央草坪",
+          "mood": "期待",
+          "era": "大学时代",
+          "summary": "我们 12 个人各写了一封信，约好五年后一起回来拆。",
+          "body": "给五年后的我们：\n\n希望那时的你，依然会为一个好看的配色激动半天；希望我们还会在群里互相催稿，也互相夸奖。\n\n如果有人走散了，就按这个日期回来，草坪还在，我们也还在。",
+          "points": [],
+          "tags": [
+            "时光胶囊",
+            "毕业"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "letter": true,
+          "sealUntil": "2031.06.20"
+        },
+        {
+          "id": "mem-lake",
+          "title": "一个人的洱海日出",
+          "date": "2026.08.09",
+          "place": "云南 · 大理",
+          "mood": "平静",
+          "era": "工作室时期",
+          "summary": "第一次一个人旅行，在湖边等到了太阳。",
+          "body": "没有行程表的五天。拍立得只剩最后一张，留给了这个早上。回来以后，我把工作室的主色改成了这片天空的颜色。",
+          "points": [],
+          "tags": [
+            "旅行",
+            "独处"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-lake.jpg",
+              "alt": "一个人的洱海日出"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "first": true,
+          "whisper": "日出前五分钟，我给你发了一条没有发出去的消息。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+.wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 40rpx; box-sizing: border-box; }
+.card { width: 100%; background: #141a2b; border-radius: 28rpx; padding: 56rpx 44rpx; box-shadow: 0 20rpx 60rpx rgba(0,0,0,.35); }
+.title { font-size: 40rpx; font-weight: 600; }
+.price { font-size: 88rpx; margin: 24rpx 0; color: #ffd7a8; font-weight: 700; }
+.desc { font-size: 28rpx; color: #9aa3ba; line-height: 1.6; margin-bottom: 40rpx; }
+.pay { border-radius: 999rpx; }
+.back { margin-top: 24rpx; background: transparent; color: #9aa3ba; border: 1px solid #2a3350; border-radius: 999rpx; }
+.msg { margin-top: 28rpx; font-size: 26rpx; color: #9aa3ba; }
+.msg.warn { color: #ffb38a; } .msg.ok { color: #8be0b0; }

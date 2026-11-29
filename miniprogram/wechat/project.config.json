@@ -1,0 +1,8 @@
+{
+  "appid": "wxYOUR_APPID_HERE",
+  "projectname": "orbit-wechat-shell",
+  "compileType": "miniprogram",
+  "libVersion": "3.0.0",
+  "setting": { "urlCheck": true, "es6": true, "enhance": true, "minified": true },
+  "description": "ORBIT 星轨：原生壳 + web-view 加载已备案 HTTPS 站点；支付走原生支付页"
+}

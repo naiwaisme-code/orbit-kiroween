@@ -1,0 +1,981 @@
+{
+  "version": 1,
+  "updated": "2026-11-14",
+  "profile": {
+    "name": "Mia Lin",
+    "latin": "MIA LIN",
+    "role": "Product designer / creative coder",
+    "pitch": "Good ideas,\ngrown into tiny universes.\n\nMy work, my story and the moments I never want to forget all live in this orbit: half showcase, half memory cabinet.",
+    "location": "Los Angeles, CA · Remote-friendly",
+    "status": "Open to creative collaborations",
+    "facts": [
+      {
+        "value": "06",
+        "label": "Selected projects"
+      },
+      {
+        "value": "09",
+        "label": "Treasured memories"
+      },
+      {
+        "value": "03",
+        "label": "Concept honors"
+      },
+      {
+        "value": "05",
+        "label": "Core skills"
+      }
+    ],
+    "contacts": [
+      {
+        "label": "Collab focus",
+        "value": "Digital products / interactive design",
+        "href": ""
+      },
+      {
+        "label": "How I work",
+        "value": "Project-based / remote or LA",
+        "href": ""
+      },
+      {
+        "label": "Demo email",
+        "value": "hello@orbit-demo.invalid",
+        "href": "",
+        "reveal": true
+      }
+    ],
+    "anniversaries": [
+      {
+        "name": "Graduation Day",
+        "date": "2026.06.20",
+        "yearly": true
+      },
+      {
+        "name": "Little Orbit Lab",
+        "date": "2025.03.01",
+        "yearly": false
+      },
+      {
+        "name": "7th Orbit Week",
+        "date": "2026.05.02",
+        "yearly": true
+      }
+    ],
+    "moments": [
+      {
+        "text": "You saved me the last slice of watermelon and pretended you didn't want it."
+      },
+      {
+        "text": "Sharing one umbrella in the rain: my left shoulder and your right got soaked."
+      },
+      {
+        "text": "In the 2 a.m. feedback chat, all you wrote was: I'm here."
+      },
+      {
+        "text": "Our first red-eye together, you gave me one of your earbuds."
+      },
+      {
+        "text": "You remember I hate cilantro better than my own mom does."
+      },
+      {
+        "text": "In the grad photo you flashed a secret sign only I understood."
+      },
+      {
+        "text": "After the beach ride we'd tanned to the exact same shade."
+      },
+      {
+        "text": "You said 'take your time' and I actually got better, slowly."
+      },
+      {
+        "text": "Counting seagulls with you at Santa Monica pier. We got to 99."
+      },
+      {
+        "text": "The hot coffee you brought on install night is still the best I've had."
+      }
+    ]
+  },
+  "settings": {
+    "showDrafts": true,
+    "world": "shelf",
+    "demoMode": true,
+    "gift": {
+      "on": false,
+      "to": "Sam",
+      "from": "Mia",
+      "message": "All the late nights, beach rides and sunrises we shared this year, I quietly tucked them into this little universe.\n\nHappy birthday. May you always have the courage to look farther.",
+      "ritual": "birthday",
+      "candles": 24,
+      "wish": "May you always have the courage to look farther.",
+      "wraps": true,
+      "gacha": true
+    },
+    "music": {
+      "src": "bgm:orbit-ambient",
+      "title": "ORBIT ambient (demo track)"
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  "sections": [
+    {
+      "id": "projects",
+      "name": "Selected Work",
+      "latin": "Selected Projects",
+      "hue": "sky",
+      "shape": "cube",
+      "items": [
+        {
+          "id": "lumi-weather",
+          "title": "Lumi Weather Station",
+          "org": "LUMI WEATHER · Interactive product",
+          "role": "Product design / 3D creative dev",
+          "date": "2025.09",
+          "summary": "Turns rain, wind and feels-like temperature into a walkable miniature city of weather.",
+          "body": "I started by interviewing commuters and found that hourly numbers don't help anyone decide what to wear or how to get around. So the weather lives in a low-poly city block: cloud height maps to visibility, ripples show rainfall, and wind-chime trails hint at wind direction. After paper wireframes, I tested camera and zoom in a gray-box version, then added day/night materials and a 'one minute before you leave' mode. In a 12-person walkthrough, the time to find the key forecast dropped by 26% on average.",
+          "points": [
+            "Weather layers toggle on and off to avoid clutter",
+            "Gray-box camera tests before any materials",
+            "12-person walkthrough, 26% faster lookups"
+          ],
+          "tags": [
+            "3D data storytelling",
+            "Interactive prototype",
+            "Creative coding"
+          ],
+          "end": "2025.12",
+          "form": "screen",
+          "star": true,
+          "draft": false,
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/lumi-weather-1.jpg",
+              "alt": "Lumi Weather Station: weather diorama cover"
+            },
+            {
+              "type": "image",
+              "src": "media/lumi-weather-2.jpg",
+              "alt": "Lumi Weather Station: concept UI and weather layers"
+            },
+            {
+              "type": "video",
+              "src": "media/lumi-walkthrough.mp4",
+              "poster": "media/lumi-walkthrough-poster.jpg",
+              "alt": "Lumi Weather Station: UI walkthrough recording (demo)"
+            }
+          ]
+        },
+        {
+          "id": "moon-mail",
+          "title": "Moon Mail",
+          "org": "MOON MAIL · Indie game",
+          "role": "Game design / interaction & levels",
+          "date": "2025.03",
+          "summary": "Drive a tiny mail truck through moon dust and deliver unsent hellos to the residents.",
+          "body": "Built around the idea that low gravity can still feel human, this is a ten-minute delivery loop. Players read a short letter, plan a two-stop route, then deliver with bouncy driving and a magnetic robot arm. I began with paper levels and gray boxes to test jump landings, letter reading and fail-and-retry, then dropped the leaderboard and let lamplight, hot tea and thank-you gifts drive exploration. Of 28 playtesters, 24 went looking for the hidden reply on their own.",
+          "points": [
+            "Two resources: battery and letter deadlines",
+            "Dust rings preview each jump landing",
+            "28 playtesters, 24 found the hidden reply"
+          ],
+          "tags": [
+            "Indie game",
+            "Level design",
+            "Narrative play"
+          ],
+          "end": "2025.08",
+          "form": "box",
+          "star": true,
+          "draft": false,
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/moon-mail-1.jpg",
+              "alt": "Moon Mail: lunar delivery game concept cover"
+            }
+          ]
+        },
+        {
+          "id": "bloom-garden",
+          "title": "Algorithm Garden",
+          "org": "BLOOM · Generative art installation",
+          "role": "Systems design / creative dev",
+          "date": "2026.01",
+          "summary": "Gestures, lingering and standing side by side grow into a digital garden that never repeats.",
+          "body": "The installation uses a depth camera to read headcount, distance and wave speed, and never stores video. Each flower grows from three rules: stem curve, petal opening and hue. One person lingering makes a bud; two people waving in sync pollinate it. I tuned parameters with 2D particles first, then mapped them to a three-screen wall and flower-shaped lamps, with a slow idle 'breathing' state. After three test rounds, recognition lag fell from 1.8 s to 0.6 s, and I added gesture calibration at wheelchair height.",
+          "points": [
+            "Pose features only, no video saved",
+            "Solo and duo rules give different feedback",
+            "Recognition lag cut from 1.8 s to 0.6 s"
+          ],
+          "tags": [
+            "Generative art",
+            "Spatial interaction",
+            "Parametric design"
+          ],
+          "end": "2026.04",
+          "form": "frame",
+          "star": true,
+          "draft": false,
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/bloom-garden-1.jpg",
+              "alt": "Algorithm Garden: glass flowers, generative art"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "works",
+      "name": "Visual Play",
+      "latin": "Visual Playground",
+      "hue": "pink",
+      "shape": "donut",
+      "items": [
+        {
+          "id": "moon-echo",
+          "title": "Moon Echo",
+          "form": "clapper",
+          "summary": "A short film about being seen, where a silent moonscape finds its own voice.",
+          "body": "A tiny probe walking alone across the moon meets a light that hums at its own frequency. As the sound waves spread, the quiet terrain slowly fills with color.\n\nGeometric characters, soft volumetric light and particle motion carry the feeling through rhythm and space.",
+          "points": [
+            "Storyboarded and paced all 12 shots",
+            "Unified materials for probe, moon and light waves",
+            "Composed for both landscape and vertical"
+          ],
+          "tags": [
+            "Motion short",
+            "3D visuals",
+            "Spatial storytelling"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "video",
+              "src": "media/moon-echo-trailer.mp4",
+              "poster": "media/moon-echo-trailer-poster.jpg",
+              "alt": "Moon Echo: 10-second trailer (demo)"
+            },
+            {
+              "type": "image",
+              "src": "media/moon-echo-1.jpg",
+              "alt": "Moon Echo: key art for the motion short"
+            }
+          ],
+          "star": true,
+          "draft": false,
+          "org": "Original motion short · 01:42",
+          "role": "Storyboard / motion / sound storytelling",
+          "date": "2026.06"
+        },
+        {
+          "id": "pocket-atlas",
+          "title": "Pocket Atlas",
+          "form": "book",
+          "summary": "24 sparks of inspiration, bound into a pocket-sized universe you can carry.",
+          "body": "I collected everyday window shadows, street signs, sounds and colors, and turned them into shapes, palettes and motion rules.\n\nEvery page is an idea that can keep growing, from paper layout to interaction sketch, so inspiration leaves a trail.",
+          "points": [
+            "Organized 24 experiments into four seasonal chapters",
+            "Built one grid, color key and index",
+            "Designed detachable cards and a dual cover"
+          ],
+          "tags": [
+            "Editorial design",
+            "Visual experiments",
+            "Print & materials"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/pocket-atlas-1.jpg",
+              "alt": "Pocket Atlas: visual experiment book cover"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "org": "POCKET ATLAS · Visual experiments",
+          "role": "Visual experiments / editorial & book design",
+          "date": "2026.05"
+        },
+        {
+          "id": "slow-market",
+          "title": "Slow Corner Store",
+          "form": "box",
+          "summary": "Mood-boosting supplies for busy lives, where taking a pause is the whole product.",
+          "body": "Built on the idea of 'five minutes for yourself', this is a set of three concept products, each with its own emotional temperature.\n\nCream, peach and mint make up a light packaging system. Rounded openings, reusable boxes and stickers turn unwrapping into a small moment of calm.",
+          "points": [
+            "Designed logo, typeface and three color sets",
+            "Built packaging and tabletop scenes",
+            "Made an expandable sticker and graphic system"
+          ],
+          "tags": [
+            "Brand system",
+            "Packaging",
+            "3D product visuals"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/slow-market-1.jpg",
+              "alt": "Slow Corner Store: concept brand packaging"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "org": "SLOW MARKET · Concept brand",
+          "role": "Brand visuals / packaging / 3D",
+          "date": "2026.03"
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "name": "Experience",
+      "latin": "Experience",
+      "hue": "lilac",
+      "shape": "planet",
+      "items": [
+        {
+          "id": "independent",
+          "title": "Independent creative designer",
+          "form": "badge",
+          "summary": "Starting from one good question and pushing the concept all the way to a prototype you can use.",
+          "body": "I design independently across creative tools, interactive exhibits and brand experiences.\n\nThe work spans user flows, interface, 3D visuals and working prototypes. I care about how it looks and about whether every interaction feels natural.",
+          "points": [
+            "Aligned teams with interactive prototypes",
+            "Maintained components, states and visual specs",
+            "Documented design decisions and iterations"
+          ],
+          "tags": [
+            "Independent work",
+            "Product experience",
+            "Prototype delivery"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "Little Orbit Lab",
+          "role": "Product design / creative dev",
+          "date": "2026.06",
+          "end": "Present"
+        },
+        {
+          "id": "studio-intern",
+          "title": "Interaction design intern",
+          "form": "badge",
+          "summary": "Building a consistent, light experience language between product logic and brand expression.",
+          "body": "I helped explore two concept tools, moving step by step from use cases and information structure to high-fidelity prototypes.\n\nWith visual and engineering teammates I worked through states, motion and feedback so static designs became experiences people can use.",
+          "points": [
+            "Mapped core task flows and error states",
+            "Built interaction and motion prototypes",
+            "Wrote component specs and dev handoff notes"
+          ],
+          "tags": [
+            "Teamwork",
+            "Information architecture",
+            "Interaction design"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "Driftlight Digital Workshop",
+          "role": "Digital experience team",
+          "date": "2025.07",
+          "end": "2025.12"
+        }
+      ]
+    },
+    {
+      "id": "awards",
+      "name": "Awards",
+      "latin": "Little Milestones",
+      "hue": "butter",
+      "shape": "star",
+      "items": [
+        {
+          "id": "nova-gold",
+          "title": "Rising Star Creative Award",
+          "form": "trophy",
+          "summary": "Lumi Weather Station: making numbers read like everyday scenery.",
+          "body": "Pairing weather data with spatial storytelling showed another way to do information design.\n\nThis trophy holds a patient journey from research to gray box to a finished experience.",
+          "points": [
+            "Selected for the annual concept product showcase",
+            "Unified product, visual and interaction design"
+          ],
+          "tags": [
+            "Concept product",
+            "Experience design"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "Sprout Creative Festival · Concept Products",
+          "role": "Rookie of the Year",
+          "date": "2026.06"
+        },
+        {
+          "id": "orbit-silver",
+          "title": "Interaction Silver Award",
+          "form": "medal",
+          "summary": "Moon Mail: one letter and one small reply give exploration a heartbeat.",
+          "body": "A clear task loop and delicate emotional feedback make a warm, lightweight game.\n\nThe silver medal honors steady polish on pacing, readability and fail-and-retry.",
+          "points": [],
+          "tags": [
+            "Narrative play",
+            "Indie game"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "Glimmer Interaction Challenge · Narrative Track",
+          "role": "Silver Award",
+          "date": "2026.03"
+        },
+        {
+          "id": "bloom-selection",
+          "title": "Editors' Pick Installation",
+          "form": "certificate",
+          "summary": "Algorithm Garden: letting different people meet in front of the same digital flowers.",
+          "body": "Flowers grow in response to gestures and teamwork, with the algorithm hidden behind easy-to-read rules.\n\nThe exhibit version has three states: solo exploring, duo collaboration and idle breathing.",
+          "points": [],
+          "tags": [
+            "Generative art",
+            "Spatial interaction"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "Seventh Orbit Design Week · Space Lab",
+          "role": "Editors' Pick of the Year",
+          "date": "2026.05"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "Toolkit",
+      "latin": "Creative Toolkit",
+      "hue": "mint",
+      "shape": "capsule",
+      "items": [
+        {
+          "id": "product-design",
+          "title": "Product experience design",
+          "form": "figure",
+          "summary": "From use cases and information structure to interaction details and hi-fi screens.",
+          "body": "I'm strongest at untangling task flows, information hierarchy and state feedback: make the core flow clear first, then give the experience its own personality.",
+          "points": [
+            "Scenario and task analysis",
+            "Information architecture and flows",
+            "Prototypes and usability walkthroughs"
+          ],
+          "tags": [
+            "Product thinking",
+            "Experience design"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "level": 5
+        },
+        {
+          "id": "creative-code",
+          "title": "Creative coding",
+          "form": "screen",
+          "summary": "Turning visual concepts into real-time prototypes you can touch, poke and explore.",
+          "body": "I use web graphics and interaction logic to test design ideas. I focus on input, feedback and animation timing, so code becomes a creative material.",
+          "points": [
+            "Real-time graphics and feedback",
+            "State and motion organization",
+            "Performance and responsive tuning"
+          ],
+          "tags": [
+            "WebGL",
+            "JavaScript",
+            "Interactive prototype"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "level": 4
+        },
+        {
+          "id": "three-d",
+          "title": "3D visuals & materials",
+          "form": "figure",
+          "summary": "Soft materials, light and tabletop scale make digital objects you want to pick up.",
+          "body": "I explore how clay, glass, metal and paper relate as materials, and care about readability and form hierarchy at small sizes.",
+          "points": [],
+          "tags": [
+            "3D modeling",
+            "Materials",
+            "Lighting"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "level": 4
+        },
+        {
+          "id": "motion-story",
+          "title": "Motion & storytelling",
+          "form": "figure",
+          "summary": "Rhythm, transitions and micro-interactions that keep the picture moving forward.",
+          "body": "I design shots and motion from an emotional curve, using light movement to signal state so animation never steals the spotlight from content.",
+          "points": [],
+          "tags": [
+            "Motion design",
+            "Storyboarding",
+            "Micro-interactions"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "level": 4
+        },
+        {
+          "id": "design-system",
+          "title": "Design systems",
+          "form": "book",
+          "summary": "Color, components, states and specs that form one language able to keep growing.",
+          "body": "I write visual decisions down as reusable rules and leave room for different sizes, states and content changes.",
+          "points": [
+            "Color and type hierarchy",
+            "Components and interaction states",
+            "Specs and handoff"
+          ],
+          "tags": [
+            "Component system",
+            "Design specs"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "level": 4
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "latin": "Always Learning",
+      "hue": "peach",
+      "shape": "gem",
+      "items": [
+        {
+          "id": "college",
+          "title": "Digital media design",
+          "form": "cap",
+          "summary": "Studying interaction design, visual communication and creative technology.",
+          "body": "I crossed between product design, generative art and spatial interaction, and finished with Algorithm Garden as my senior project.",
+          "points": [
+            "Interaction design and data visualization",
+            "3D visuals and motion graphics",
+            "Creative coding and spatial storytelling"
+          ],
+          "tags": [
+            "Digital media",
+            "Design & technology"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "Cedar Harbor School of Design",
+          "role": "B.F.A. in Design",
+          "date": "2022.09",
+          "end": "2026.06"
+        },
+        {
+          "id": "workshop",
+          "title": "Creative coding intensive",
+          "form": "certificate",
+          "summary": "Three experiments: real-time graphics, sound interaction and spatial storytelling.",
+          "body": "In short sprints, I put code, sound and visuals into one creative process.\n\nEvery exercise ended with a small playable piece, plus notes on parameters, failed attempts and next steps.",
+          "points": [],
+          "tags": [
+            "Real-time graphics",
+            "Sound interaction",
+            "Experiments"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "org": "Driftlight Interactive Bootcamp",
+          "role": "Cross-media studio course",
+          "date": "2025.05",
+          "end": "2025.08"
+        }
+      ]
+    },
+    {
+      "id": "gifts",
+      "name": "Gift Corner",
+      "latin": "GIFT CORNER",
+      "hue": "pink",
+      "shape": "capsule",
+      "items": [
+        {
+          "summary": "Pick a wrapping paper you love first, then break the wax seal on the letter.",
+          "body": "This is the entry to Gift mode: when Sam opens the link, Sam first picks a wrapping paper (peach polka dot, lilac stars, mint gingham or midnight orbit), then opens the wax-sealed letter.\n\nSam chooses the paper, so from the moment it's unwrapped, Sam is part of the gift.",
+          "points": [],
+          "tags": [
+            "Gift mode",
+            "Unboxing"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "id": "gift-box",
+          "title": "A birthday gift for Sam",
+          "org": "Wrapping paper picked by the recipient",
+          "date": "2026.06.06",
+          "form": "giftbox"
+        },
+        {
+          "summary": "Close your eyes, make a wish, then blow the candles out one by one.",
+          "body": "The cake is topped with candles. Tap them one at a time and they go out; once they're all out, a birthday note pops up just for Sam.\n\nA ritual doesn't need to be expensive. It just needs to be thought through.",
+          "points": [],
+          "tags": [
+            "Birthday",
+            "Ritual"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "id": "gift-cake",
+          "title": "The 24th birthday cake",
+          "org": "Birthday ritual",
+          "date": "2026.06.06",
+          "form": "cake"
+        },
+        {
+          "summary": "Turn the handle. Every capsule that drops holds something small we did together.",
+          "body": "The machine is full of small things we've done together: the shoulder soaked in the rain, the shared earbud, the 'I'm here' at 2 a.m.\n\nEach turn drops one capsule, and the ones with a photo are shiny.",
+          "points": [],
+          "tags": [
+            "Capsule machine",
+            "Whispers"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "id": "gift-gacha",
+          "title": "Our memory capsule machine",
+          "org": "10 capsules · one small moment each",
+          "date": "2026.06.06",
+          "form": "gacha"
+        }
+      ]
+    },
+    {
+      "id": "memories",
+      "name": "Memory Cabinet",
+      "latin": "Memory Cabinet",
+      "hue": "peach",
+      "shape": "cloud",
+      "kind": "memory",
+      "form": "frame",
+      "items": [
+        {
+          "id": "mem-rooftop",
+          "title": "Fourth of July on the rooftop",
+          "date": "2022.07.04",
+          "place": "Seattle, WA · Capitol Hill rooftop",
+          "mood": "Joyful",
+          "era": "Teenage years",
+          "summary": "Right after senior year, we waited on the roof for fireworks over the bay.",
+          "body": "We bought the sodas at the corner store downstairs, and the clerk threw in an extra straw. The graduation schedule was pinned under a bottle and rattled in the wind.\n\nThat night I felt for the first time that the future is a map I get to draw myself.",
+          "points": [],
+          "tags": [
+            "Summer",
+            "Friends",
+            "Starting line"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-rooftop.jpg",
+              "alt": "Fourth of July on the rooftop"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "whisper": "The fireworks only lasted seven minutes. I made three wishes, and one has already come true."
+        },
+        {
+          "id": "mem-dorm",
+          "title": "My first week in the dorm",
+          "date": "2022.09.01",
+          "place": "Providence, RI · Cedar Harbor, Hall 7",
+          "mood": "Hopeful",
+          "era": "College years",
+          "summary": "Taped up my first class schedule and named the desk cactus 'Monday'.",
+          "body": "The room faced south, and the afternoon sun turned the curtains mint green. I wrote 'stay curious' on a sticky note, and it's moved with me three times since.",
+          "points": [],
+          "tags": [
+            "New start",
+            "College"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-dorm.jpg",
+              "alt": "My first week in the dorm"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "first": true
+        },
+        {
+          "id": "mem-bike",
+          "title": "Beach ride",
+          "date": "2023.07.16",
+          "place": "Santa Monica, CA · Beach path",
+          "mood": "Free",
+          "era": "College years",
+          "summary": "Rode 20 miles and the flowers in my basket made it the whole way.",
+          "body": "On the last weekend of summer break, I rode the beach path all the way to the pier. When we stopped, the sky had just turned pink. I filmed the moment, and it became the color source for the 'dusk mode' in Lumi Weather Station.",
+          "points": [],
+          "tags": [
+            "Biking",
+            "Ocean",
+            "Inspiration"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-bike.jpg",
+              "alt": "Beach ride"
+            },
+            {
+              "type": "video",
+              "src": "media/mem-bike-ride.mp4",
+              "poster": "media/mem-bike-ride-poster.jpg",
+              "alt": "Beach ride · 8-second clip"
+            }
+          ],
+          "star": true,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "whisper": "On the downhill you shouted something. The wind was too loud. Can you tell me now?"
+        },
+        {
+          "id": "mem-courtyard",
+          "title": "Grandma's backyard",
+          "date": "2024.10.27",
+          "place": "San Gabriel, CA · Persimmon tree",
+          "mood": "Nostalgic",
+          "era": "College years",
+          "summary": "Grandma says persimmons are sweetest after the first frost.",
+          "body": "This page is just for me. The bamboo chair is the same one from when I was little, and the flowers on the teapot are ones Grandma painted herself.\n\n(Only me: this memory won't appear when you publish or share a visitor copy.)",
+          "points": [],
+          "tags": [
+            "Home",
+            "Autumn"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-courtyard.jpg",
+              "alt": "Grandma's backyard"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": true,
+          "form": "frame"
+        },
+        {
+          "id": "mem-latenight",
+          "title": "Feedback at 2 a.m.",
+          "date": "2025.11.30",
+          "place": "Little Orbit Lab, Los Angeles, CA",
+          "mood": "Tired but worth it",
+          "era": "Studio years",
+          "summary": "Version 14 finally made the little planet 'breathe'.",
+          "body": "It rained outside the whole time, and the tea got refilled three times. My sketchbook was full of stars, and the little planet on screen finally moved just right. The next day the client said: that's the feeling.",
+          "points": [],
+          "tags": [
+            "Work",
+            "Perseverance"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-latenight.jpg",
+              "alt": "Feedback at 2 a.m."
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame"
+        },
+        {
+          "id": "mem-letter",
+          "title": "A letter to me, ten years from now",
+          "date": "2026.01.01",
+          "place": "My desk · Los Angeles, CA",
+          "mood": "Calm",
+          "era": "Studio years",
+          "summary": "An unsent letter, written only for the future me.",
+          "body": "I hope you still remember why you started: not to be seen, but to make the things you love, carefully.\n\nIf you get tired, go for a beach ride.",
+          "points": [],
+          "tags": [
+            "Self-talk"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "private": true,
+          "form": "frame",
+          "letter": true,
+          "sealUntil": "2036.01.01"
+        },
+        {
+          "id": "mem-exhibit",
+          "title": "The night we installed the show",
+          "date": "2026.05.02",
+          "place": "Brooklyn, NY · 7th Orbit Week, B2",
+          "mood": "Nervous & excited",
+          "era": "Studio years",
+          "summary": "When Algorithm Garden lit up, the whole hall went quiet.",
+          "body": "Cardboard boxes, ladders, tape and a laptop at two percent. At 1 a.m. the glass flowers lit up for the first time by the rules we'd written. Three days later, it was named an Editors' Pick.",
+          "points": [],
+          "tags": [
+            "Exhibit",
+            "Highlight"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-exhibit.jpg",
+              "alt": "The night we installed the show"
+            }
+          ],
+          "star": true,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "first": true
+        },
+        {
+          "id": "mem-graduation",
+          "title": "Graduation day",
+          "date": "2026.06.20",
+          "place": "Providence, RI · Cedar Harbor, Main Lawn",
+          "mood": "Proud",
+          "era": "College years",
+          "summary": "We threw our caps so high that nobody knew whose was whose on the way down.",
+          "body": "Four years felt like one long experiment. Thesis project, all-nighters, shows and friends, all tossed into the sky that day.",
+          "points": [],
+          "tags": [
+            "Graduation",
+            "Youth"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-graduation.jpg",
+              "alt": "Graduation day"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame"
+        },
+        {
+          "id": "mem-capsule",
+          "title": "The time capsule under the lawn",
+          "date": "2026.06.20",
+          "place": "Providence, RI · Cedar Harbor, Main Lawn",
+          "mood": "Hopeful",
+          "era": "College years",
+          "summary": "Twelve of us each wrote a letter, and we'll dig it up together in five years.",
+          "body": "To us, five years from now:\n\nI hope you still get excited for hours about a great color palette. I hope we still nag each other for drafts in the group chat, and cheer each other on, too.\n\nIf anyone drifted off, come back on this date. The lawn is still here, and so are we.",
+          "points": [],
+          "tags": [
+            "Time capsule",
+            "Graduation"
+          ],
+          "links": [],
+          "media": [],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "letter": true,
+          "sealUntil": "2031.06.20"
+        },
+        {
+          "id": "mem-lake",
+          "title": "Sunrise at the lake, just me",
+          "date": "2026.08.09",
+          "place": "Lake Tahoe, CA · Dock at dawn",
+          "mood": "Calm",
+          "era": "Studio years",
+          "summary": "My first solo trip, and the sun finally showed up over the water.",
+          "body": "Five days with no itinerary. I had one snapshot left in the camera, and I saved it for this morning. When I got home, I changed the lab's main color to the color of that sky.",
+          "points": [],
+          "tags": [
+            "Travel",
+            "Solitude"
+          ],
+          "links": [],
+          "media": [
+            {
+              "type": "image",
+              "src": "media/mem-lake.jpg",
+              "alt": "Sunrise at the lake, just me"
+            }
+          ],
+          "star": false,
+          "draft": false,
+          "private": false,
+          "form": "frame",
+          "first": true,
+          "whisper": "Five minutes before sunrise I wrote you a message I never sent."
+        }
+      ]
+    }
+  ]
+}

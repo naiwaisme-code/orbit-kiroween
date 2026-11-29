@@ -1,0 +1,12 @@
+{
+  "id": "gift-unwrap",
+  "market": "us",
+  "name": "ORBIT Gift Unwrap",
+  "purpose": "Forgot a gift? Make a 3D gift that opens like a present in 3 minutes: wrapping paper, a wax-sealed letter, candles and a memory capsule machine.",
+  "title": "ORBIT Gift Unwrap",
+  "description": "Forgot a gift? Make one in 3 minutes: your friend picks the wrapping paper, opens a letter, blows out the candles and spins a memory capsule machine.",
+  "templates": ["birthday", "anniversary", "confession", "longdistance", "holidays", "graduation", "mothersday"],
+  "hideGift": false,
+  "shareImage": "assets/og/gift.jpg",
+  "files": { "content": "content.json", "patches": "patches.json" }
+}

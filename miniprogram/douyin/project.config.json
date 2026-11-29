@@ -1,0 +1,5 @@
+{
+  "appid": "ttYOUR_APPID_HERE",
+  "projectname": "orbit-douyin-shell",
+  "setting": { "urlCheck": true, "es6": true, "minified": true }
+}

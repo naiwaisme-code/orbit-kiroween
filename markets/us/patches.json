@@ -1,0 +1,179 @@
+[
+  {
+    "why": "Gallery thumbnail label needs English word order",
+    "find": "'aria-label': '第 ' + (k + 1) + ' 个媒体',",
+    "replace": "'aria-label': 'Media ' + (k + 1),"
+  },
+  {
+    "why": "Timeline title: possessive in English",
+    "find": "text: (VIEW.profile.name ? VIEW.profile.name + '的' : '') + '记忆时间轴' }",
+    "replace": "text: VIEW.profile.name ? VIEW.profile.name + '’s memory timeline' : 'Memory timeline' }"
+  },
+  {
+    "why": "Remove-media button label",
+    "find": "'aria-label': '移除第 ' + (index + 1) + ' 个媒体',",
+    "replace": "'aria-label': 'Remove media ' + (index + 1),"
+  },
+  {
+    "why": "Media limit toast",
+    "find": "toast('每条内容最多添加 ' + LIMITS.media + ' 个媒体')",
+    "replace": "toast('You can add up to ' + LIMITS.media + ' photos or videos per item')",
+    "count": 2
+  },
+  {
+    "why": "Publish dialog title: possessive",
+    "find": "$('#publishTitle').textContent = (CONTENT.profile.name || '你') + '的专属主页 · 独立网址';",
+    "replace": "$('#publishTitle').textContent = (CONTENT.profile.name ? CONTENT.profile.name + '’s page' : 'Your page') + ' · your own link';"
+  },
+  {
+    "why": "Special-day counters: 'Day 1,234' and 'N days to go'",
+    "find": "return d >= 0 ? { text: a.name + ' · 第 ' + (d + 1).toLocaleString('zh-CN') + ' 天', days: d + 1, past: true } : { text: '距离' + a.name + '还有 ' + (-d) + ' 天', days: -d, past: false };",
+    "replace": "return d >= 0 ? { text: a.name + ' · Day ' + (d + 1).toLocaleString('en-US'), days: d + 1, past: true } : { text: a.name + ' · ' + (-d) + (-d === 1 ? ' day' : ' days') + ' to go', days: -d, past: false };"
+  },
+  {
+    "why": "Yearly special day: 'Today: X · 3 years' / 'X · 12 days to go'",
+    "find": "return { text: left === 0 ? '今天是' + a.name + (times > 0 ? '（第 ' + times + ' 年）' : '') + ' 🎉' : '距离' + a.name + '还有 ' + left + ' 天', days: left, past: false, today: left === 0 };",
+    "replace": "return { text: left === 0 ? 'Today: ' + a.name + (times > 0 ? ' · ' + times + (times === 1 ? ' year' : ' years') : '') + ' 🎉' : a.name + ' · ' + left + (left === 1 ? ' day' : ' days') + ' to go', days: left, past: false, today: left === 0 };"
+  },
+  {
+    "why": "Sealed time-capsule sentence",
+    "find": "text: (item.letter ? '这封信' : '这段记忆') + '被放进了时光胶囊，' + item.sealUntil + ' 才能拆开' + (left > 0 ? '（还有 ' + left + ' 天）' : '') + '。' })];",
+    "replace": "text: (item.letter ? 'This letter' : 'This memory') + ' is in a time capsule. It opens on ' + showDate(item.sealUntil) + (left > 0 ? ' (in ' + left + (left === 1 ? ' day' : ' days') + ')' : '') + '.' })];"
+  },
+  {
+    "why": "Default titles for wizard photos",
+    "find": "(t.id === 'resume' ? '作品 ' + (k + 1) : '第 ' + (k + 1) + ' 个瞬间')",
+    "replace": "(t.id === 'resume' ? 'Work ' + (k + 1) : 'Moment ' + (k + 1))"
+  },
+  {
+    "why": "Star map aria label with plural",
+    "find": "'aria-label': '足迹星图：点亮了 ' + places.length + ' 个地方' });",
+    "replace": "'aria-label': 'Star map: ' + places.length + (places.length === 1 ? ' place' : ' places') + ' lit up' });"
+  },
+  {
+    "why": "Star map heading with plural",
+    "find": "el('strong', { text: '已点亮 ' + places.length + ' 个地方' })",
+    "replace": "el('strong', { text: places.length + (places.length === 1 ? ' place' : ' places') + ' lit up' })"
+  },
+  {
+    "why": "Made-up place names note with plural",
+    "find": "text: '有 ' + (places.length - known) + ' 个地名是自己起的名字（或没能对上真实城市），它们按去过的先后排成一串星座，只表示“去过”，不代表真实方位。' }",
+    "replace": "text: ((places.length - known) === 1 ? '1 place is a name you made up (or one we couldn’t match to a real city). It sits' : (places.length - known) + ' places are names you made up (or ones we couldn’t match to real cities). They sit') + ' in a little constellation in the order you went: it means “been there,” not a real location.' }"
+  },
+  {
+    "why": "Candles left status",
+    "find": "else status.textContent = '还剩 ' + lit + ' 根蜡烛'; };",
+    "replace": "else status.textContent = lit + (lit === 1 ? ' candle' : ' candles') + ' left'; };"
+  },
+  {
+    "why": "Candle button label",
+    "find": "'aria-label': '吹灭第 ' + (k + 1) + ' 根蜡烛',",
+    "replace": "'aria-label': 'Blow out candle ' + (k + 1),"
+  },
+  {
+    "why": "Birthday title with ordinal",
+    "find": "text: g.candles ? n.to + ' 的 ' + g.candles + ' 岁生日' : '给 ' + n.to + ' 的生日蛋糕' }",
+    "replace": "text: g.candles ? n.to + '’s ' + ordinalEn(g.candles) + ' birthday' : 'A birthday cake for ' + n.to }"
+  },
+  {
+    "why": "Wizard letter title",
+    "find": "title: t.id === 'memorial' ? '写给你的信' : '给' + w.to.trim() + '的一封信',",
+    "replace": "title: t.id === 'memorial' ? 'A letter to you' : 'A letter for ' + w.to.trim(),"
+  },
+  {
+    "why": "Wizard gift title",
+    "find": "title: '给' + w.to.trim() + '的礼物', org: '包装纸由你自己挑',",
+    "replace": "title: 'A gift for ' + w.to.trim(), org: '包装纸由你自己挑',"
+  },
+  {
+    "why": "Wizard cake title with ordinal",
+    "find": "title: (g.candles ? g.candles + ' 岁的' : '') + '生日蛋糕',",
+    "replace": "title: g.candles ? ordinalEn(g.candles) + ' birthday cake' : 'Birthday cake',"
+  },
+  {
+    "why": "Edit-together status with plural",
+    "find": "SPACE.editors + ' 位编辑者'",
+    "replace": "SPACE.editors + (SPACE.editors === 1 ? ' editor' : ' editors')",
+    "count": 3
+  },
+  {
+    "why": "Year-in-review poster title",
+    "find": "const name = VIEW.profile.name || '我';\n  g.fillText(name + '的 ' + year, 80, 220);",
+    "replace": "const name = VIEW.profile.name || '';\n  g.fillText((name ? name + '’s ' : 'My ') + year, 80, 220);"
+  },
+  {
+    "why": "AI caption sentence",
+    "find": "text: '这段放在你的原文旁边，单独保存；你自己写的' + (task === 'letter' ? '信' : '标题、正文、照片和视频') + '一个字都没动。' }",
+    "replace": "text: 'Saved separately, next to your own words. Your ' + (task === 'letter' ? 'letter' : 'title, text, photos and videos') + ' stay exactly as you wrote them.' }"
+  },
+  {
+    "why": "Letter badge in memory meta (word, not seal glyph)",
+    "find": "item.letter ? el('span', { class: 'mem-letter', text: '信' }) : null,",
+    "replace": "item.letter ? el('span', { class: 'mem-letter', text: 'Letter' }) : null,"
+  },
+  {
+    "why": "Star map star label (aria) with plural",
+    "find": "'aria-label': q.p.name + '，' + n + ' 段记忆' },",
+    "replace": "'aria-label': q.p.name + ', ' + n + (n === 1 ? ' memory' : ' memories') },"
+  },
+  {
+    "why": "Star map star caption with plural",
+    "find": "text: n + ' 段 · ' + (q.p.entries[0].item.date || '').slice(0, 4) }",
+    "replace": "text: n + (n === 1 ? ' memory · ' : ' memories · ') + (q.p.entries[0].item.date || '').slice(0, 4) }"
+  },
+  {
+    "why": "Star map summary line with plural",
+    "find": "el('span', { text: ' · 共 ' + all.filter((e) => e.item.place).length + ' 段带地点的记忆' + (firstStop ? ' · 第一站：' + firstStop : '') })",
+    "replace": "el('span', { text: ((c) => ' · ' + c + (c === 1 ? ' memory' : ' memories') + ' with a place')(all.filter((e) => e.item.place).length) + (firstStop ? ' · First stop: ' + firstStop : '') })"
+  },
+  {
+    "why": "Place gallery heading with plural",
+    "find": "el('h3', { text: sel.name + ' · ' + sel.entries.length + ' 段记忆' })",
+    "replace": "el('h3', { text: sel.name + ' · ' + sel.entries.length + (sel.entries.length === 1 ? ' memory' : ' memories') })"
+  },
+  {
+    "why": "Photo wall hint with plural",
+    "find": "text: shots.length + ' 张拍立得 · 点开任意一张可以“生成拍立得”图片保存' }",
+    "replace": "text: shots.length + (shots.length === 1 ? ' snapshot' : ' snapshots') + ' · Open any one to save it as a snapshot image' }"
+  },
+  {
+    "why": "Capsule machine counter with plural",
+    "find": "'扭蛋机里还有 ' + GACHA.left.length + ' 颗扭蛋'",
+    "replace": "GACHA.left.length + (GACHA.left.length === 1 ? ' capsule' : ' capsules') + ' left in the machine'"
+  },
+  {
+    "why": "Machine label: 'gacha' is niche in the US",
+    "find": "el('span', { class: 'gacha-label', text: 'MEMORY GACHA' })",
+    "replace": "el('span', { class: 'gacha-label', text: 'MEMORY CAPSULES' })"
+  },
+  {
+    "why": "U7: last-minute sender promise line on the welcome card",
+    "find": "<p class=\"onboard-promise\">",
+    "replace": "<p class=\"onboard-hook\">Forgot a gift? Make one in 3 minutes and send it by text.</p><p class=\"onboard-promise\">",
+    "count": 1
+  },
+  {
+    "why": "U7: make the hook readable (15 px, #5a3d85 on the card is 7.6:1 against #f5efff)",
+    "find": ".onboard-promise { color: #998b9f; font-size: 11px; line-height: 1.7; }",
+    "replace": ".onboard-promise { color: #998b9f; font-size: 11px; line-height: 1.7; }\n.onboard-hook { color: #5a3d85; font-size: 15px; font-weight: 700; line-height: 1.4; }",
+    "count": 1
+  },
+  {
+    "why": "S1: the offline publish dialog starts at $3 (it showed ¥1 until /api/product answered)",
+    "find": "<strong id=\"publishAmount\">¥1</strong>",
+    "replace": "<strong id=\"publishAmount\">$3</strong>",
+    "count": 1
+  },
+  {
+    "why": "S2: 'Make one for someone' looks like the other gift buttons (no link blue, no underline)",
+    "find": ".gift-make { margin-top: 12px; }",
+    "replace": ".gift-make { margin-top: 12px; color: inherit; text-decoration: none; }",
+    "count": 1
+  },
+  {
+    "why": "FIX2: the two links in the published box (Send in Messages, Open page) look like the buttons next to them: no underline; Open page takes the text color of Copy link; btn-main keeps its own color",
+    "find": ".publish-url { font-size: 12.5px; word-break: break-all; color: var(--violet); font-weight: 600; }",
+    "replace": ".publish-url { font-size: 12.5px; word-break: break-all; color: var(--violet); font-weight: 600; }\n#publishResult a.btn { text-decoration: none; }\n#publishResult a.btn:not(.btn-main) { color: inherit; }",
+    "count": 1
+  }
+]

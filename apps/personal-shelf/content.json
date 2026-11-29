@@ -1,0 +1,4 @@
+{
+  "settings": { "world": "shelf", "gift": { "on": false } },
+  "dropSections": ["gifts"]
+}

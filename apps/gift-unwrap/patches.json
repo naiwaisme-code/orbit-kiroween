@@ -1,0 +1,27 @@
+[
+  {
+    "why": "gift-unwrap welcome: eyebrow",
+    "find": "<p class=\"onboard-eyebrow\">ORBIT · a showcase and a memory cabinet</p>",
+    "replace": "<p class=\"onboard-eyebrow\">ORBIT Gift Unwrap · a gift that opens like a present</p>"
+  },
+  {
+    "why": "gift-unwrap welcome: headline",
+    "find": "<h2>Put your work and memories<br>into one little universe that glows.</h2>",
+    "replace": "<h2>Make a gift they open<br>like a present, in 3 minutes.</h2>"
+  },
+  {
+    "why": "gift-unwrap welcome: step 1 lists the seven occasions",
+    "find": "<li><b>1</b><div><strong>Pick a template</strong><span>Birthday gift, Anniversary, Valentine, Long distance, This is my work, In memory. Just added: Happy Holidays, Graduation and Mother’s Day. Fill in a few blanks, add a few photos, and you’re done.</span></div></li>",
+    "replace": "<li><b>1</b><div><strong>Pick an occasion</strong><span>Birthday gift, Anniversary, Valentine, Long distance, Happy Holidays, Graduation or Mother’s Day. Fill in a few blanks and add a few photos.</span></div></li>"
+  },
+  {
+    "why": "gift-unwrap welcome: step 2 is the opening ritual",
+    "find": "<li><b>2</b><div><strong>Add precious moments to your memories</strong><span>Write down the date, place, and mood. Mark any of them “only me”.</span></div></li>",
+    "replace": "<li><b>2</b><div><strong>Choose how it opens</strong><span>Wrapping paper, a wax-sealed letter, candles to blow out, and a memory capsule machine.</span></div></li>"
+  },
+  {
+    "why": "gift-unwrap welcome: step 3 is preview then send",
+    "find": "<li><b>3</b><div><strong>Preview free, save offline</strong><span>When you love it, pay $3 once to publish a page with your own link.</span></div></li>",
+    "replace": "<li><b>3</b><div><strong>Preview free, then send</strong><span>Preview the opening for free. Sharing a page costs $3, once.</span></div></li>"
+  }
+]

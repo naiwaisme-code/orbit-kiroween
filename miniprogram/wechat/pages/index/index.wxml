@@ -1,0 +1,2 @@
+<!-- 整页 web-view：3D 效果、编辑器、记忆柜全部由网页渲染，与浏览器里完全一致 -->
+<web-view src="{{src}}" bindload="onWebLoad" binderror="onError"></web-view>
