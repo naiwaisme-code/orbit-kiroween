@@ -1,0 +1,10 @@
+<view class="wrap">
+  <view class="card">
+    <view class="title">生成我的专属主页</view>
+    <view class="price">¥{{priceText}}</view>
+    <view class="desc">一次性开通，获得独立网址。私密记忆不会出现在公开主页里。</view>
+    <button class="pay" type="primary" bindtap="pay" disabled="{{busy || done}}">{{busy ? '处理中…' : done ? '已完成' : '确认支付'}}</button>
+    <view class="msg {{msgKind}}" tt:if="{{msg}}">{{msg}}</view>
+    <button class="back" bindtap="back">返回</button>
+  </view>
+</view>

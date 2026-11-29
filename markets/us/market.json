@@ -1,0 +1,51 @@
+{
+  "id": "us",
+  "name": "United States",
+  "locale": "en-US",
+  "htmlLang": "en-US",
+  "currency": "USD",
+  "symbol": "$",
+  "timeZone": "America/New_York",
+  "product": {
+    "amount": 300,
+    "currency": "USD",
+    "name": "ORBIT page"
+  },
+  "addons": {
+    "password": 100,
+    "slug": 100,
+    "nobadge": 100
+  },
+  "addonNames": {
+    "password": "Password lock",
+    "slug": "Custom link",
+    "nobadge": "No ORBIT badge"
+  },
+  "cap": 500,
+  "refundDays": 7,
+  "statementDescriptor": "ORBIT PAGE",
+  "features": {
+    "companions": false,
+    "miniPrograms": false,
+    "badge": true,
+    "listing": true,
+    "recovery": true,
+    "share": true,
+    "autoPublish": true,
+    "holidays": true
+  },
+  "legal": {
+    "terms": "/legal/terms",
+    "privacy": "/legal/privacy",
+    "refunds": "/legal/refunds",
+    "content": "/legal/content-policy"
+  },
+  "files": {
+    "strings": "strings.json",
+    "messages": "messages.json",
+    "patches": "patches.json",
+    "geo": "geo.json",
+    "bgm": "bgm.json",
+    "demo": "../../content/demo.en-US.json"
+  }
+}

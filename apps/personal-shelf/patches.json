@@ -1,0 +1,22 @@
+[
+  {
+    "why": "personal-shelf welcome: eyebrow",
+    "find": "<p class=\"onboard-eyebrow\">ORBIT · a showcase and a memory cabinet</p>",
+    "replace": "<p class=\"onboard-eyebrow\">ORBIT Personal Shelf · your own memory cabinet</p>"
+  },
+  {
+    "why": "personal-shelf welcome: step 1 lists only its two templates",
+    "find": "<li><b>1</b><div><strong>Pick a template</strong><span>Birthday gift, Anniversary, Valentine, Long distance, This is my work, In memory. Just added: Happy Holidays, Graduation and Mother’s Day. Fill in a few blanks, add a few photos, and you’re done.</span></div></li>",
+    "replace": "<li><b>1</b><div><strong>Pick a template</strong><span>This is my work or In memory. Fill in a few blanks, add a few photos, and you’re done.</span></div></li>"
+  },
+  {
+    "why": "personal-shelf welcome: step 3 is about keeping it",
+    "find": "<li><b>3</b><div><strong>Preview free, save offline</strong><span>When you love it, pay $3 once to publish a page with your own link.</span></div></li>",
+    "replace": "<li><b>3</b><div><strong>Preview free, save offline</strong><span>Save your shelf as one web page file that you can keep and open anywhere.</span></div></li>"
+  },
+  {
+    "why": "personal-shelf welcome: the hook line is about the shelf, not a gift",
+    "find": "<p class=\"onboard-hook\">Forgot a gift? Make one in 3 minutes and send it by text.</p>",
+    "replace": "<p class=\"onboard-hook\">A shelf for your work and your memories, just for you.</p>"
+  }
+]

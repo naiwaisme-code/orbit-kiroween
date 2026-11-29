@@ -1,0 +1,12 @@
+{
+  "id": "personal-shelf",
+  "market": "us",
+  "name": "ORBIT Personal Shelf",
+  "purpose": "Your own 3D memory shelf, for yourself: your work and your memories on a shelf to pick up, a toy galaxy, and a memory cabinet.",
+  "title": "ORBIT Personal Shelf",
+  "description": "Your own 3D memory shelf, just for you: your work and memories sit on a shelf to pick up and explore, or switch to a toy galaxy where every moment is a collected star.",
+  "templates": ["resume", "memorial"],
+  "hideGift": true,
+  "shareImage": "assets/og/default.jpg",
+  "files": { "content": "content.json", "patches": "patches.json" }
+}

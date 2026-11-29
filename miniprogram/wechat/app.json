@@ -1,0 +1,12 @@
+{
+  "pages": ["pages/index/index", "pages/pay/pay"],
+  "window": {
+    "navigationBarTitleText": "ORBIT 星轨",
+    "navigationBarBackgroundColor": "#0b0f1a",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#0b0f1a"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

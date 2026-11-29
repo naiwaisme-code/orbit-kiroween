@@ -1,0 +1,33 @@
+node_modules/
+dist/
+.cache/
+.playwright/
+*.log
+.DS_Store
+._*
+.runtime/
+qa-shots/
+site/
+
+# Kept on disk if present, but not part of the public contest tree:
+# Local packaging, third-party research, unconfirmed source originals,
+# and large video working files.
+ORBIT星轨简历_商业版.html
+精简包说明.txt
+assets/originals/
+docs/reference/
+docs/竞品功能与付费点调研.md
+docs/商业化上架指南.md
+docs/推进记录.md
+docs/陪伴伙伴.md
+docs/隐私政策_模板.md
+docs/用户协议_模板.md
+docs/us/Competition_Kit_参赛材料.md
+docs/us/Competition_Kit_参赛材料.md.bak*
+docs/us/美国版交付说明.md
+docs/us/美国版交付说明.md.bak*
+docs/us/US_Market_Playbook_美国市场打法.md
+docs/us/video/
+docs/us/growth/research/
+docs/us/growth/growth_plan_sources.md
+docs/us/growth/qa/

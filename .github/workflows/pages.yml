@@ -1,0 +1,47 @@
+# Builds both apps into one static site and publishes it on GitHub Pages.
+# It runs the same command you can run on your computer: npm run build:site
+# The owner turns Pages on once: Settings > Pages > Source: GitHub Actions. No secret is used.
+# ORBIT_SITE_URL assumes a project page (https://<owner>.github.io/<repo>/). A repo named <owner>.github.io is served from the root instead; change the line then.
+name: Pages
+
+on:
+  push:
+    branches: [main, r8-apps]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build both apps
+        env:
+          ORBIT_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+          ORBIT_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: npm run build:site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

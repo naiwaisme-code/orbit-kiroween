@@ -1,0 +1,31 @@
+{
+  "id": "cn",
+  "name": "中国大陆",
+  "locale": "zh-CN",
+  "htmlLang": "zh-CN",
+  "currency": "CNY",
+  "symbol": "¥",
+  "timeZone": "",
+  "product": {
+    "amount": 100,
+    "currency": "CNY",
+    "name": "ORBIT 星轨 · 专属主页（一次性开通）"
+  },
+  "addons": {
+    "password": 300,
+    "slug": 500,
+    "outfits": 600,
+    "companion": 3500
+  },
+  "cap": 0,
+  "features": {
+    "companions": true,
+    "miniPrograms": true,
+    "badge": false,
+    "listing": false,
+    "recovery": false,
+    "share": false,
+    "autoPublish": false
+  },
+  "files": {}
+}

@@ -1,0 +1,28 @@
+{
+  "name": "orbit",
+  "version": "1.0.0",
+  "description": "ORBIT: Your life, on a shelf. A 3D memory shelf and a gift that opens like a present. Kiroween 2026 Skeleton Crew entry.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "start": "node server/cli.mjs serve",
+    "dev": "node server/cli.mjs serve --dev",
+    "orders": "node server/cli.mjs orders",
+    "dev:mark-paid": "node server/cli.mjs dev:mark-paid",
+    "build:us": "node scripts/build.mjs --market us",
+    "dev:us": "node server/cli.mjs serve --market us --dev",
+    "start:us": "node server/cli.mjs serve --market us",
+    "dev:us:mark-paid": "node server/cli.mjs dev:mark-paid --market us",
+    "dev:us:stats": "node server/cli.mjs stats --market us --dev",
+    "i18n:us": "node scripts/i18n.mjs report --market us",
+    "qa:us": "node scripts/qa-us.mjs",
+    "build:site": "node scripts/build-site.mjs",
+    "check:static": "node scripts/check-static.mjs site"
+  },
+  "license": "MIT"
+}
