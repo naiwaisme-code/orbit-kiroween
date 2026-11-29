@@ -63,13 +63,13 @@ Open http://127.0.0.1:8787 — still local, still test mode. There is no web end
 
 To rebuild the offline US file: `npm run build:us`.
 
-## GitHub Pages (after the owner publishes this repo)
+## GitHub Pages
 
-A workflow at `.github/workflows/pages.yml` runs `npm run build:site` and deploys the `site/` folder. It uses no secrets. After the repository is public, turn on **Settings → Pages → Source: GitHub Actions**. Expected URLs, once the repo name is known:
+A workflow at `.github/workflows/pages.yml` runs `npm run build:site` and deploys the `site/` folder. It uses no secrets. Pages is served from **Settings → Pages → Source: GitHub Actions**. Live URLs:
 
-- `https://<owner>.github.io/<repo>/`
-- `https://<owner>.github.io/<repo>/personal-shelf/`
-- `https://<owner>.github.io/<repo>/gift-unwrap/`
+- `https://naiwaisme-code.github.io/orbit-kiroween/`
+- `https://naiwaisme-code.github.io/orbit-kiroween/personal-shelf/`
+- `https://naiwaisme-code.github.io/orbit-kiroween/gift-unwrap/`
 
 The workflow runs on `main`, on `r8-apps`, and on manual `workflow_dispatch`.
 
