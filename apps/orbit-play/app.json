@@ -1,0 +1,89 @@
+{
+  "id": "orbit-play",
+  "market": "us",
+  "name": "ORBIT Play",
+  "purpose": "The same 3D shelf, but nothing sits still: things swap cubbies when you look away, cubbies hide 5-second games, planets merge in the galaxy, and an arcade of nine tiny games stars your own memories.",
+  "title": "ORBIT Play",
+  "description": "Your life, on a shelf. It does not sit still. Poke a memory for a 5-second game, catch the troublemakers, merge planets, play nine tiny games starring your stuff, then send the whole room as one file.",
+  "templates": [
+    "birthday",
+    "anniversary",
+    "confession",
+    "longdistance",
+    "resume",
+    "memorial",
+    "holidays",
+    "graduation",
+    "mothersday"
+  ],
+  "hideGift": false,
+  "shareImage": "assets/og/default.jpg",
+  "files": {
+    "content": "content.json",
+    "patches": "patches.json"
+  },
+  "play": {
+    "brand": "ORBIT",
+    "css": [
+      "play.css"
+    ],
+    "js": [
+      "play-core.js",
+      "play-tempers.js",
+      "play-secret.js",
+      "play-clean.js",
+      "play-stickers.js",
+      "play-visitors.js",
+      "play-micro.js",
+      "play-galaxy.js",
+      "play-td.js",
+      "play-run.js",
+      "play-cat.js",
+      "play-match.js",
+      "play-jar.js",
+      "play-claw.js",
+      "play-spot.js",
+      "play-poker.js",
+      "play-photo.js",
+      "play-gift.js",
+      "play-duo.js"
+    ],
+    "props": [
+      {
+        "id": "prop-boat",
+        "file": "hi3d-boat-play.glb",
+        "h": 0.34
+      },
+      {
+        "id": "prop-key",
+        "file": "hi3d-key-play.glb",
+        "h": 0.78
+      },
+      {
+        "id": "prop-mitten",
+        "file": "hi3d-mitten-play.glb",
+        "h": 0.74
+      },
+      {
+        "id": "prop-mug",
+        "file": "hi3d-mug-play.glb",
+        "h": 0.54
+      },
+      {
+        "id": "prop-seedling",
+        "file": "hi3d-seedling-play.glb",
+        "h": 0.8
+      }
+    ],
+    "phrases": [
+      [
+        "ORBIT · Put your work and memories in a little universe that glows",
+        "ORBIT · Your life, on a shelf. It does not sit still."
+      ]
+    ],
+    "tag": ""
+  },
+  "features": {
+    "companions": true
+  }
+}

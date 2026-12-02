@@ -1,0 +1,129 @@
+{
+ "settings": {
+  "world": "shelf",
+  "gift": {
+   "on": true
+  }
+ },
+ "dropSections": [],
+ "addSections": [
+  {
+   "at": 0,
+   "section": {
+    "id": "pocket",
+    "name": "Pocket Things",
+    "latin": "Pocket Things",
+    "hue": "lime",
+    "shape": "ball",
+    "form": "figure",
+    "items": [
+     {
+      "id": "prop-mug",
+      "title": "The enamel mug",
+      "org": "Pocket Things · Camp kitchen",
+      "role": "Chief of coffee",
+      "date": "2023.08",
+      "form": "figure",
+      "star": false,
+      "summary": "Chipped on a camping trip. Coffee tastes 12% better out of it. That is not science.",
+      "body": "It fell off a rock, bounced twice and landed in the lake. I went in after it with my shoes on.\n\nThe chip on the rim is exactly where my lip goes. We have an understanding.",
+      "points": [
+       "Survived one lake",
+       "Holds exactly one bad idea",
+       "Never been in a dishwasher"
+      ],
+      "tags": [
+       "Hi3D model",
+       "Camping",
+       "Still chipped"
+      ]
+     },
+     {
+      "id": "prop-key",
+      "title": "The key to nothing",
+      "org": "Pocket Things · Coat pocket",
+      "role": "Opens no known door",
+      "date": "2020.02",
+      "form": "figure",
+      "summary": "It opens no door I can find. I kept it anyway, in case the door finds me.",
+      "body": "Found in a winter coat I bought second-hand. I have tried it on 41 locks so far.\n\nOne day something will click and I will be either rich or arrested.",
+      "points": [
+       "41 locks tried",
+       "0 locks opened",
+       "Still hopeful"
+      ],
+      "tags": [
+       "Hi3D model",
+       "Mystery",
+       "Second-hand coat"
+      ]
+     },
+     {
+      "id": "prop-mitten",
+      "title": "The lone mitten",
+      "org": "Pocket Things · Lost and found",
+      "role": "The one who stayed",
+      "date": "2021.12",
+      "form": "figure",
+      "summary": "Its twin left in 2021. This one stayed and has been dramatic about it ever since.",
+      "body": "The other one fell out on a bus somewhere between Atwater and downtown.\n\nI still wear this one. One warm hand is better than none.",
+      "points": [
+       "Left hand only",
+       "Smells like snow",
+       "Waiting by the door"
+      ],
+      "tags": [
+       "Hi3D model",
+       "Winter",
+       "Missing its twin"
+      ]
+     },
+     {
+      "id": "prop-boat",
+      "title": "The paper boat",
+      "org": "Pocket Things · Rainy day",
+      "role": "Admiral of one puddle",
+      "date": "2019.04",
+      "form": "figure",
+      "summary": "Folded from a bus transfer. Sailed one puddle. Retired undefeated.",
+      "body": "We missed the bus, so Sam folded the transfer into a boat and we raced it down the gutter.\n\nIt beat a leaf and a bottle cap. Nobody has challenged it since.",
+      "points": [
+       "1 voyage",
+       "1 win",
+       "Slightly soggy"
+      ],
+      "tags": [
+       "Hi3D model",
+       "Rain",
+       "Undefeated"
+      ]
+     },
+     {
+      "id": "prop-seedling",
+      "title": "The seedling",
+      "org": "Pocket Things · Windowsill",
+      "role": "Has opinions about sunlight",
+      "date": "2024.03",
+      "form": "figure",
+      "summary": "It was the pit of a lunch avocado. Now it has opinions about sunlight.",
+      "body": "Three toothpicks, a jam jar and nine weeks of nothing. Then one morning, a crack.\n\nIt leans toward the window like it is listening for gossip.",
+      "points": [
+       "9 weeks of nothing",
+       "1 dramatic crack",
+       "Leans left"
+      ],
+      "tags": [
+       "Hi3D model",
+       "Windowsill",
+       "Slow drama"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "rename": [],
+ "profile": {
+  "pitch": "Your life,\non a shelf.\nIt does not sit still.\n\nThings swap cubbies when you look away. Catch one and it talks back."
+ }
+}

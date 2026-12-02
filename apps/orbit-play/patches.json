@@ -1,0 +1,47 @@
+[
+  {
+    "why": "play welcome: eyebrow",
+    "find": "<p class=\"onboard-eyebrow\">ORBIT · a showcase and a memory cabinet</p>",
+    "replace": "<p class=\"onboard-eyebrow\">ORBIT · a memory shelf that misbehaves</p>"
+  },
+  {
+    "why": "play welcome: headline",
+    "find": "<h2>Put your work and memories<br>into one little universe that glows.</h2>",
+    "replace": "<h2>Your life, on a shelf.<br>It does not sit still.</h2>"
+  },
+  {
+    "why": "play welcome: step 1 is the 5-second games",
+    "find": "<li><b>1</b><div><strong>Pick a template</strong><span>Birthday gift, Anniversary, Valentine, Long distance, This is my work, In memory. Just added: Happy Holidays, Graduation and Mother’s Day. Fill in a few blanks, add a few photos, and you’re done.</span></div></li>",
+    "replace": "<li><b>1</b><div><strong>Poke a memory</strong><span>Each one hides a 5-second game. Win a sticker, or lose and read it anyway.</span></div></li>"
+  },
+  {
+    "why": "play welcome: step 2 is the troublemakers",
+    "find": "<li><b>2</b><div><strong>Add precious moments to your memories</strong><span>Write down the date, place, and mood. Mark any of them “only me”.</span></div></li>",
+    "replace": "<li><b>2</b><div><strong>Catch the troublemakers</strong><span>Things swap cubbies and shove their neighbors when you look away. Tap one to send it home.</span></div></li>"
+  },
+  {
+    "why": "play welcome: step 3 is make it yours",
+    "find": "<li><b>3</b><div><strong>Preview free, save offline</strong><span>When you love it, pay $3 once to publish a page with your own link.</span></div></li>",
+    "replace": "<li><b>3</b><div><strong>Make it yours, then send it</strong><span>Swap in your own photos and words. Save the whole room as one web page file and send it to a friend.</span></div></li>"
+  },
+  {
+    "why": "play welcome: the hook line is the arcade",
+    "find": "<p class=\"onboard-hook\">Forgot a gift? Make one in 3 minutes and send it by text.</p>",
+    "replace": "<p class=\"onboard-hook\">Also inside: a galaxy where memories merge, and an arcade full of tiny games.</p>"
+  },
+  {
+    "why": "play identity: left rail eyebrow",
+    "find": "<p class=\"showcase-eyebrow\">SELECTED UNIVERSE / 2026</p>",
+    "replace": "<p class=\"showcase-eyebrow\">A SHELF THAT MISBEHAVES / 2026</p>"
+  },
+  {
+    "why": "play identity: the highlights button",
+    "find": ">Browse highlights <span aria-hidden=\"true\">↗</span></button>",
+    "replace": ">Show me the good ones <span aria-hidden=\"true\">↗</span></button>"
+  },
+  {
+    "why": "play welcome: the promise line (this edition has daily rounds and nothing to buy)",
+    "find": "<p class=\"onboard-promise\">No daily quests, no streak-repair cards. Paid links never expire. Updates never delete your content. Export an offline page anytime.</p>",
+    "replace": "<p class=\"onboard-promise\">Nothing to buy here. Updates never delete your content. Save the whole room as one page anytime.</p>"
+  }
+]

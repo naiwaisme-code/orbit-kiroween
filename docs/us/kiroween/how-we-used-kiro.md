@@ -22,6 +22,16 @@ Our documented workflow used **Kiro Crew**, the dashboard app for Kiro agents:
 - **Automated tests and QA**: `npm test` passes 107 automated tests on the `r8-apps` branch that adds the two-app static site. On the earlier frozen build that was filmed (commit `a332860`), 79 automated tests passed, and the `qa:us` browser QA script passed 31 of 31 checks before the final small fixes. The `i18n:us` check reports 0 of 1,006 US English strings missing.
 - **Video pipeline**: Captures were scripted with Playwright, composited and encoded in Swift, and narrated with a MiniMax AI voice. An earlier v2 cut (https://youtu.be/HFc8uLTsaHk, about 2:50) was edited in Jianying (CapCut) and shows the single-app frozen build rather than both Skeleton Crew apps end to end; both apps are live in the public repository and on GitHub Pages.
 
+## ORBIT Play (1–2 December 2026)
+
+ORBIT Play, the third app, was run by one **Kiro Crew** lead agent from plan to merge:
+
+- **Plan**: the lead play-tested the shelf as a new player on desktop and phone, built a list of 1,000 well-loved games with a source and a number on every row (`docs/play/research/`), and turned both into a ranked plan of fixes and new games.
+- **Skeleton first**: the template only gained empty `PLAY` hooks (`src/index.html`) and a `play` block for app folders (`server/apps.mjs`, `server/assemble.mjs`). The other two apps build exactly as before, and `npm test` still passes 107 of 107.
+- **Round one**: seven Kiro Crew worker chats built seven features at the same time, each in its own git worktree, against a shared brief and API note (`docs/play/PLAY_API.md`). The lead merged them one by one.
+- **Round two**: the lead wrote the shared core changes itself (settings, daily rounds, result cards, module buttons) and a written brief for each new feature, with most of the game copy written in advance. It handed the briefs to an OpenAI Codex agent that worked in up to four parallel branches. For every branch, the lead fetched it, merged it on a trial worktree, reran that feature's checks and the shared checks on desktop and phone sizes, read the screenshots, and only then merged it, or sent back a fix list first.
+- **Checks**: `scripts/play-qa.mjs` drives headless Chrome through one step file per feature (`qa/`, 26 files), with real taps, drags and keys, and fails any run with a page error or a network request. A final pass ran every step file on desktop and phone on the same build, plus the offline single file opened straight from disk.
+
 ## Not claimed
 
 We do not claim the following unless the owner later confirms them from their own use:
