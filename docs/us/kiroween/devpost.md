@@ -68,7 +68,7 @@ For the demo video pipeline, we combined Playwright-scripted captures with compo
 ## Accomplishments that we're proud of
 
 - Shipping a complete gifting experience as two distinct apps built from one shared starter, plus a third app, ORBIT Play, from the same starter, all live on GitHub Pages.
-- Strong verification across builds: **107 automated tests** (`npm test`) passing on the `r8-apps` branch that adds the two-app static site, **79 automated tests** on the earlier frozen build that was filmed, **31 of 31 checks** passing in our `qa:us` browser QA script on that frozen build before the final small fixes, and **0 missing strings** out of 1,006 in our `i18n:us` check.
+- Strong verification across builds: **107 automated tests** (`npm test`) passing with all three apps in the build (the same 107 passed on the `r8-apps` branch that added the two-app static site), **79 automated tests** on the earlier frozen build that was filmed, **31 of 31 checks** passing in our `qa:us` browser QA script on that frozen build before the final small fixes, and **0 missing strings** out of 1,006 in our `i18n:us` check. For ORBIT Play, 26 browser QA suites (`qa/`, run by `scripts/play-qa.mjs`) ran 2,283 checks across desktop and phone sizes, all passing, plus the offline single file opened from disk.
 - Coordinating more than 30 ledger-tracked tasks with Conductor mode, isolated worktrees, independent plan reviews, and separate QA chats—plus parallel research across 1,110 products where a reviewer spot-checked 80 quotes and then 20 more, with all 100 matching.
 - Catching real polish issues through independent reviews, including a leftover non-US currency amount in the offline publish dialog, an unstyled link, and awkward copy.
 
