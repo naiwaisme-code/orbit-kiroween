@@ -5,7 +5,7 @@ import { resolve, dirname, extname, relative, isAbsolute, sep } from 'node:path'
 import { fileURLToPath } from 'node:url';
 import { translateTemplate, stripCodeComments } from './i18n.mjs';
 import { loadMarket, clientMarket } from './market.mjs';
-import { loadApp, overlayContent } from './apps.mjs';
+import { loadApp, overlayContent, renameText } from './apps.mjs';
 import { sharedPatches } from './app-patches.mjs';
 
 export const PROJECT_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -14,11 +14,11 @@ export const PROJECT_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..
 export function applyPatches(source, patches = []) {
   let out = source;
   for (const [i, p] of patches.entries()) {
-    if (!p || typeof p.find !== 'string' || typeof p.replace !== 'string' || !p.find) throw new Error('Patch #' + i + ' needs find/replace strings');
+    if (!p || typeof p.find !== 'string' || (typeof p.replace !== 'string' && typeof p.replace !== 'function') || !p.find) throw new Error('Patch #' + i + ' needs find/replace strings');
     const want = Number.isInteger(p.count) ? p.count : 1;
     const parts = out.split(p.find);
     if (parts.length - 1 !== want) throw new Error('Patch #' + i + ' (' + (p.why || p.find.slice(0, 60)) + ') matched ' + (parts.length - 1) + ' time(s), expected ' + want);
-    out = parts.join(p.replace);
+    out = parts.join(typeof p.replace === 'function' ? p.replace() : p.replace);
   }
   return out;
 }
@@ -144,10 +144,25 @@ export function fillCompanionSlot(template, data) {
 export { MEDIA_TYPES };
 /** 应用层（只在 options.app 给出时才会运行）：对已翻译成英文的页面做精确替换，再把应用信息写进市场槽位。 */
 export function applyApp(html, app, market, { static: isStatic = false, repoUrl = '', siteUrl = '' } = {}) {
-  const features = { ...clientMarket(market).features, templates: app.templates, ...(app.hideGift ? { hideGift: true } : {}), ...(isStatic ? { static: true } : {}) };
-  const patched = applyPatches(html, [...sharedPatches(app, { static: isStatic, repoUrl, siteUrl }), ...app.patches]);
+  const features = { ...clientMarket(market).features, ...(app.features || {}), templates: app.templates, ...(app.hideGift ? { hideGift: true } : {}), ...(isStatic ? { static: true } : {}) };
+  let patched = applyPatches(html, [...sharedPatches(app, { static: isStatic, repoUrl, siteUrl }), ...app.patches]);
+  if (app.play) patched = applyPlay(patched, app.play);
   // 静态构建没有服务端，所以也不给页面法律页地址（那些页面是服务端渲染的）
   return fillMarketSlot(patched, { ...clientMarket(market), ...(isStatic ? { legal: {} } : {}), features, app: { id: app.id, name: app.name } });
+}
+
+/** Play layer: brand name → the small-model slot → styles and scripts at the end of the template. The scripts run in the template's closure and plug in through the PLAY hooks. */
+export function applyPlay(html, play) {
+  let out = applyPatches(html, [{ why: 'play: the export file name carries the brand without spaces', find: "filename:safeName+'-ORBIT-'+", replace: "filename:safeName+'-" + play.fileBrand + "-'+" }]);
+  for (const [from, to] of play.phrases || []) out = out.split(from).join(to);
+  out = out.split('ORBIT').join(play.brand);
+  out = applyPatches(out, [{ why: 'play: the bundled models get their own data slot', find: '<script type="application/json" id="orbit-companions-page">{}</script>', replace: () => '<script type="application/json" id="orbit-companions-page">{}</script>\n<script type="application/json" id="orbit-props">' + encodeJsonForHtmlScript({ items: play.props }) + '</script>' }]);
+  // the play scripts read the app's brand (cards, panels, file names) and its share tag from these three constants
+  const head = '\nconst PLAY_BRAND = ' + JSON.stringify(play.brand) + ', PLAY_FILE_BRAND = ' + JSON.stringify(play.fileBrand) + ', PLAY_TAG = ' + JSON.stringify(play.tag || '') + ';\n';
+  return applyPatches(out, [
+    { why: 'play: styles go at the end of the style sheet', find: '</style>', replace: () => play.css + '\n</style>' },
+    { why: 'play: the script goes right before the page boots', find: "\nif (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);", replace: () => head + play.js + "\nif (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);" },
+  ]);
 }
 
 export async function assemble(options = {}) {
@@ -160,8 +175,12 @@ export async function assemble(options = {}) {
   let source = localizeTemplate(await readFile(options.templatePath || resolve(root, 'src/index.html'), 'utf8'), market, { strict: process.env.ORBIT_I18N_LAX !== '1' });
   if (app) source = applyApp(source, app, market, { static: !!options.static, repoUrl: options.repoUrl || process.env.ORBIT_REPO_URL || '', siteUrl: options.siteUrl || process.env.ORBIT_SITE_URL || '' });
   // 不卖陪伴伙伴的市场（美国）：不把伙伴立绘和模型打包进页面
-  const companions = market && market.features.companions === false ? { art: {}, glb: {} } : await loadCompanionAssets(root, { inlineGlb: options.inlineGlb !== false });
-  const template = fillCompanionSlot(fillBgmSlot(source, await loadBgmLibrary(root, market)), companions);
+  // an app can switch the companions on by itself (ORBIT Play casts the felt cat and girl)
+  const companionsOn = app && app.features && typeof app.features.companions === 'boolean' ? app.features.companions : !(market && market.features.companions === false);
+  const companions = !companionsOn ? { art: {}, glb: {} } : await loadCompanionAssets(root, { inlineGlb: options.inlineGlb !== false });
+  const rename = app && app.overlay && Array.isArray(app.overlay.rename) ? app.overlay.rename : null;
+  const library = await loadBgmLibrary(root, market);
+  const template = fillCompanionSlot(fillBgmSlot(source, rename ? library.map((t) => ({ ...t, title: renameText(t.title, rename) })) : library), companions);
   const contentPath = options.contentPath || (market && market.demoPath) || undefined;
   const loaded = await loadDemoContent({ ...options, contentPath });
   const content = app ? overlayContent(loaded.content, app.overlay) : loaded.content;

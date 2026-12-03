@@ -51,14 +51,14 @@ async function tree(dir, prefix = '') {
   return out;
 }
 
-test('build:site builds both apps into one folder with relative links and absolute share images', async () => {
+test('build:site builds all three apps into one folder with relative links and absolute share images', async () => {
   const out = await mkdtemp(join(tmpdir(), 'orbit-site-'));
   const before = tracked();
   const r = spawnSync(process.execPath, [SITE, '--out', out], { cwd: ROOT, encoding: 'utf8', env: { ...process.env, ORBIT_REPO_URL: 'https://github.com/owner/orbit', ORBIT_SITE_URL: 'https://owner.github.io/orbit/' } });
   assert.equal(r.status, 0, r.stderr);
-  assert.deepEqual(await tree(out), ['gift-unwrap/index.html', 'gift-unwrap/share.jpg', 'index.html', 'personal-shelf/index.html', 'personal-shelf/share.jpg']);
+  assert.deepEqual(await tree(out), ['gift-unwrap/index.html', 'gift-unwrap/share.jpg', 'index.html', 'orbit-play/index.html', 'orbit-play/share.jpg', 'personal-shelf/index.html', 'personal-shelf/share.jpg']);
   const index = await readFile(join(out, 'index.html'), 'utf8');
-  assert.ok(index.includes('href="./personal-shelf/"') && index.includes('href="./gift-unwrap/"'));
+  assert.ok(index.includes('href="./personal-shelf/"') && index.includes('href="./gift-unwrap/"') && index.includes('href="./orbit-play/"'));
   assert.deepEqual([...index.matchAll(/(?:href|src)="(\/[^"]*)"/g)].map((m) => m[1]), [], 'no absolute-path link');
   assert.ok(index.includes('href="https://github.com/owner/orbit"') && index.includes('Source code (MIT)'));
   assert.equal(/Apple Pay|Google Pay|Stripe|iMessage/.test(index), false);
