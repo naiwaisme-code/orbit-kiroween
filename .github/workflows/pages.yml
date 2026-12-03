@@ -1,4 +1,4 @@
-# Builds both apps into one static site and publishes it on GitHub Pages.
+# Builds all three apps into one static site and publishes it on GitHub Pages.
 # It runs the same command you can run on your computer: npm run build:site
 # The owner turns Pages on once: Settings > Pages > Source: GitHub Actions. No secret is used.
 # ORBIT_SITE_URL assumes a project page (https://<owner>.github.io/<repo>/). A repo named <owner>.github.io is served from the root instead; change the line then.
@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Build both apps
+      - name: Build all three apps
         env:
           ORBIT_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
           ORBIT_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
